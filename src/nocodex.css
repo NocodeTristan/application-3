@@ -1,0 +1,129 @@
+@import "tailwindcss";
+
+
+@theme {
+    --color-primary: #3366FF;
+    --color-secondary: #FF7A45;
+    --color-tertiary: #53156E;
+    --color-alternate: #E0E6EF;
+    --color-primary-text: #1A1A1A;
+    --color-secondary-text: #4A4A4A;
+    --color-primary-background: #F9FAFC;
+    --color-secondary-background: #FFFFFF;
+    --color-success: #52C41A;
+    --color-info: #2196F3;
+    --color-warning: #FAAD14;
+    --color-error: #FF4D4F;
+    --color-accent-one: #7A5FFF;
+    --color-accent-two: #16A085;
+    --color-accent-three: #FF6B3D;
+    --color-accent-four: #F4B400;
+}
+
+@layer theme {
+    .dark {
+        --color-primary: #7A1CAC;
+        --color-secondary: #B31474;
+        --color-tertiary: #53156E;
+        --color-alternate: #e0e3e7;
+        --color-primary-text: #FFFFFF;
+        --color-secondary-text: #EBD3F8;
+        --color-primary-background: #000000;
+        --color-secondary-background: #2E073F;
+        --color-success: #4CAF50;
+        --color-info: #2196F3;
+        --color-warning: #FFC107;
+        --color-error: #F44336;
+        --color-accent-one: #D94CF5;
+        --color-accent-two: #FF9800;
+        --color-accent-three: #5CE1E6;
+        --color-accent-four: #FFD700;
+    }
+}
+
+* {
+    box-sizing: border-box;
+}
+
+#app-root, .part-container {
+  height: 100%;
+  width: 100%;
+}
+
+.template.part-container > .part > .part-content {
+  position: absolute;
+}
+
+.part {
+  display: contents;
+}
+
+.horizontal-list > .part-content ,
+.vertical-list > .part-content {
+  display: flex;
+}
+
+.horizontal-list > .part-content {
+  flex-direction: row;
+}
+
+body {
+    margin: 0;
+    font-family: Poppins;
+    height: 100vh;
+}
+
+.MuiFormControl-root {
+    width: 100%;
+}
+
+body .float-ui-container > .float-ui-arrow {
+    border-color: #9c38ff;
+}
+
+body .float-ui-container[data-float-ui-placement='top'].errorPopper > .float-ui-arrow {
+    border-top-color: #ff003d;
+}
+
+body .float-ui-container[data-float-ui-placement='right'].errorPopper > .float-ui-arrow {
+    border-right-color: #ff003d;
+}
+
+body .float-ui-container[data-float-ui-placement='left'].errorPopper > .float-ui-arrow {
+    border-left-color: #ff003d;
+}
+
+body .float-ui-container[data-float-ui-placement='bottom'].errorPopper > .float-ui-arrow {
+    border-bottom-color: #ff003d;
+}
+
+body .float-ui-container.errorPopper {
+    border: 1px solid #ff003d !important;
+    color: #ff003d;
+}
+
+body .float-ui-container ul {
+    list-style: none;
+    margin-left: 0;
+    padding-left: 0;
+}
+
+body .float-ui-container {
+    z-index: 10000;
+    max-width: 800px;
+    border: 1px solid #9c38ff !important;
+    border-radius: 4px !important;
+    background-color: #fff;
+    box-shadow:
+        0px 2px 4px -1px rgb(0 0 0 / 20%),
+        0px 4px 5px 0px rgb(0 0 0 / 14%),
+        0px 1px 10px 0px rgb(0 0 0 / 12%);
+}
+
+.text-part {
+    line-height: 1.5;
+}
+
+.cdk-overlay-container {
+    z-index: 100000 !important;
+}

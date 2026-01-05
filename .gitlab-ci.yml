@@ -1,0 +1,47 @@
+stages:
+  - build
+  - deploy
+  - cleanup
+
+build_site:
+  stage: build
+  image: node:20-slim
+  rules:
+    # 0. ONLY ALLOW THIS WITH TAGS.
+    - if: $CI_COMMIT_TAG
+      when: always
+    - when: never
+  script:
+    - npm ci
+    - npm run build
+  artifacts:
+    paths:
+      - dist/
+    expire_in: 1 hour
+
+# The consolidated deployment job
+deploy_minio:
+  stage: deploy
+  image:
+    name: amazon/aws-cli:latest
+    entrypoint: [""]
+  rules:
+    # 0. ONLY ALLOW THIS WITH TAGS.
+    - if: $CI_COMMIT_TAG
+      when: always
+    - when: never
+
+    # 1. Trigger via API with a tag (v1, production, accept, test)
+    - if: $TARGET_ENV == "PRODUCTION"
+      variables: { DEPLOY_FOLDER: "production" }
+    - if: $TARGET_ENV == "ACCEPT"
+      variables: { DEPLOY_FOLDER: "accept" }
+    - if: $TARGET_ENV == "TEST"
+      variables: { DEPLOY_FOLDER: "test" }
+
+  script:
+    - aws configure set aws_access_key_id $MINIO_ACCESS_KEY
+    - aws configure set aws_secret_access_key $MINIO_SECRET_KEY
+    - aws configure set default.region us-east-1
+    # Dynamically builds the path: s3://bucket/dev/123 or s3://bucket/production/123
+    - aws --endpoint-url $MINIO_URL s3 sync dist/ s3://$MINIO_BUCKET_NAME/$DEPLOY_FOLDER/e09e6d9e-7aec-43ff-8eed-a54b2a2d567b --delete --acl public-read
