@@ -1,0 +1,2043 @@
+@import url('https://fonts.googleapis.com/css?family=Roboto:wght@300;400;500|Poppins:wght@300;400;500|Inter|sans-serif&display=swap');@import url('https://fonts.googleapis.com/icon?family=Material+Icons&display=swap');
+body {--primary-color: #3366FF;--secondary-color: #FF7A45;--tertiary-color: #53156E;--alternate-color: #E0E6EF;--primary-background-color: #F9FAFC;--secondary-background-color: #FFFFFF;--primary-text-color: #1A1A1A;--secondary-text-color: #4A4A4A;--success-color: #52C41A;--info-color: #2196F3;--warning-color: #FAAD14;--error-color: #FF4D4F;--accent-one-color: #7A5FFF;--accent-two-color: #16A085;--accent-three-color: #FF6B3D;--accent-four-color: #F4B400;--display-large-font-color:var(--primary-text-color);--display-large-font-family:Inter,sans-serif;--display-large-font-size:50px;--display-large-font-weight:400;--display-large-letter-spacing:0px;--display-large-font-style:normal;--display-medium-font-color:var(--primary-text-color);--display-medium-font-family:Inter,sans-serif;--display-medium-font-size:44px;--display-medium-font-weight:400;--display-medium-letter-spacing:0px;--display-medium-font-style:normal;--display-small-font-color:var(--primary-text-color);--display-small-font-family:Inter,sans-serif;--display-small-font-size:36px;--display-small-font-weight:600;--display-small-letter-spacing:0px;--display-small-font-style:normal;--headline-large-font-color:var(--primary-text-color);--headline-large-font-family:Inter,sans-serif;--headline-large-font-size:32px;--headline-large-font-weight:600;--headline-large-letter-spacing:0px;--headline-large-font-style:normal;--headline-medium-font-color:var(--primary-text-color);--headline-medium-font-family:Inter,sans-serif;--headline-medium-font-size:24px;--headline-medium-font-weight:400;--headline-medium-letter-spacing:0px;--headline-medium-font-style:normal;--headline-small-font-color:var(--primary-text-color);--headline-small-font-family:Inter,sans-serif;--headline-small-font-size:24px;--headline-small-font-weight:500;--headline-small-letter-spacing:0px;--headline-small-font-style:normal;--title-large-font-color:var(--primary-text-color);--title-large-font-family:Inter,sans-serif;--title-large-font-size:22px;--title-large-font-weight:500;--title-large-letter-spacing:0px;--title-large-font-style:normal;--title-medium-font-color:var(--primary-color);--title-medium-font-family:Inter,sans-serif;--title-medium-font-size:18px;--title-medium-font-weight:400;--title-medium-letter-spacing:0px;--title-medium-font-style:normal;--title-small-font-color:var(--primary-color);--title-small-font-family:Inter,sans-serif;--title-small-font-size:16px;--title-small-font-weight:400;--title-small-letter-spacing:0px;--title-small-font-style:normal;--label-large-font-color:var(--secondary-text-color);--label-large-font-family:Inter,sans-serif;--label-large-font-size:16px;--label-large-font-weight:400;--label-large-letter-spacing:0px;--label-large-font-style:normal;--label-medium-font-color:var(--secondary-text-color);--label-medium-font-family:Inter,sans-serif;--label-medium-font-size:14px;--label-medium-font-weight:400;--label-medium-letter-spacing:0px;--label-medium-font-style:normal;--label-small-font-color:var(--secondary-text-color);--label-small-font-family:Inter,sans-serif;--label-small-font-size:12px;--label-small-font-weight:400;--label-small-letter-spacing:0px;--label-small-font-style:normal;--body-large-font-color:var(--primary-text-color);--body-large-font-family:Inter,sans-serif;--body-large-font-size:16px;--body-large-font-weight:400;--body-large-letter-spacing:0px;--body-large-font-style:normal;--body-medium-font-color:var(--primary-text-color);--body-medium-font-family:Inter,sans-serif;--body-medium-font-size:14px;--body-medium-font-weight:400;--body-medium-letter-spacing:0px;--body-medium-font-style:normal;--body-small-font-color:var(--primary-text-color);--body-small-font-family:Inter,sans-serif;--body-small-font-size:12px;--body-small-font-weight:400;--body-small-letter-spacing:0px;--body-small-font-style:normal;--primary-background-color: #F9FAFC;--secondary-background-color: #FFFFFF;}
+
+
+
+.dark {--primary-color: #7A1CAC;--secondary-color: #B31474;--tertiary-color: #53156E;--alternate-color: #e0e3e7;--primary-background-color: #000000;--secondary-background-color: #2E073F;--primary-text-color: #FFFFFF;--secondary-text-color: #EBD3F8;--success-color: #4CAF50;--info-color: #2196F3;--warning-color: #FFC107;--error-color: #F44336;--accent-one-color: #D94CF5;--accent-two-color: #FF9800;--accent-three-color: #5CE1E6;--accent-four-color: #FFD700;--display-large-font-color:var(--primary-text-color);--display-large-font-family:Inter,sans-serif;--display-large-font-size:50px;--display-large-font-weight:400;--display-large-letter-spacing:0px;--display-large-font-style:normal;--display-medium-font-color:var(--primary-text-color);--display-medium-font-family:Inter,sans-serif;--display-medium-font-size:44px;--display-medium-font-weight:400;--display-medium-letter-spacing:0px;--display-medium-font-style:normal;--display-small-font-color:var(--primary-text-color);--display-small-font-family:Inter,sans-serif;--display-small-font-size:36px;--display-small-font-weight:600;--display-small-letter-spacing:0px;--display-small-font-style:normal;--headline-large-font-color:var(--primary-text-color);--headline-large-font-family:Inter,sans-serif;--headline-large-font-size:32px;--headline-large-font-weight:600;--headline-large-letter-spacing:0px;--headline-large-font-style:normal;--headline-medium-font-color:var(--primary-text-color);--headline-medium-font-family:Inter,sans-serif;--headline-medium-font-size:24px;--headline-medium-font-weight:400;--headline-medium-letter-spacing:0px;--headline-medium-font-style:normal;--headline-small-font-color:var(--primary-text-color);--headline-small-font-family:Inter,sans-serif;--headline-small-font-size:24px;--headline-small-font-weight:500;--headline-small-letter-spacing:0px;--headline-small-font-style:normal;--title-large-font-color:var(--primary-text-color);--title-large-font-family:Inter,sans-serif;--title-large-font-size:22px;--title-large-font-weight:500;--title-large-letter-spacing:0px;--title-large-font-style:normal;--title-medium-font-color:var(--primary-color);--title-medium-font-family:Inter,sans-serif;--title-medium-font-size:18px;--title-medium-font-weight:400;--title-medium-letter-spacing:0px;--title-medium-font-style:normal;--title-small-font-color:var(--primary-color);--title-small-font-family:Inter,sans-serif;--title-small-font-size:16px;--title-small-font-weight:400;--title-small-letter-spacing:0px;--title-small-font-style:normal;--label-large-font-color:var(--secondary-text-color);--label-large-font-family:Inter,sans-serif;--label-large-font-size:16px;--label-large-font-weight:400;--label-large-letter-spacing:0px;--label-large-font-style:normal;--label-medium-font-color:var(--secondary-text-color);--label-medium-font-family:Inter,sans-serif;--label-medium-font-size:14px;--label-medium-font-weight:400;--label-medium-letter-spacing:0px;--label-medium-font-style:normal;--label-small-font-color:var(--secondary-text-color);--label-small-font-family:Inter,sans-serif;--label-small-font-size:12px;--label-small-font-weight:400;--label-small-letter-spacing:0px;--label-small-font-style:normal;--body-large-font-color:var(--primary-text-color);--body-large-font-family:Inter,sans-serif;--body-large-font-size:16px;--body-large-font-weight:400;--body-large-letter-spacing:0px;--body-large-font-style:normal;--body-medium-font-color:var(--primary-text-color);--body-medium-font-family:Inter,sans-serif;--body-medium-font-size:14px;--body-medium-font-weight:400;--body-medium-letter-spacing:0px;--body-medium-font-style:normal;--body-small-font-color:var(--primary-text-color);--body-small-font-family:Inter,sans-serif;--body-small-font-size:12px;--body-small-font-weight:400;--body-small-letter-spacing:0px;--body-small-font-style:normal;--primary-background-color: #000000;--secondary-background-color: #2E073F;}
+
+#app-root #template-448621f7-3fdd-4930-8c72-88656273b3b8 {position: relative;z-index: 1;} 
+@media screen and (max-width: 767px) and (min-width: 0px) {#app-root #part-51a46d5f-ba04-4167-afb5-600cb34f03ef #id-51a46d5f-ba04-4167-afb5-600cb34f03ef.part-content {--part-width: 100%;--followers-width: 100%;--part-height: 100%;--followers-height: 100%;--part-min-width: initial;--part-min-height: initial;--part-max-width: initial;--part-max-height: initial;width:100%;height: 100%;min-width: initial;min-height: initial;max-width: initial;max-height: initial;z-index: 0;top: 0px;left: 0px;display: block;} 
+} 
+@media screen and (max-width: 10000px) and (min-width: 1025px) {#app-root #part-51a46d5f-ba04-4167-afb5-600cb34f03ef #id-51a46d5f-ba04-4167-afb5-600cb34f03ef.part-content {--part-width: 100%;--followers-width: 100%;--part-height: 100%;--followers-height: 100%;--part-min-width: initial;--part-min-height: 300px;--part-max-width: 400px;--part-max-height: 300px;width:100%;height: 100%;min-width: initial;min-height: 300px;max-width: 400px;max-height: 300px;z-index: 0;top: 0px;left: 0px;display: block;} 
+} 
+#app-root #part-92422e1d-9417-45a0-a752-ab48f0047913 #id-92422e1d-9417-45a0-a752-ab48f0047913.part-content {--part-width: 100%;--followers-width: 100%;--part-height: fit-content;--followers-height: fit-content;--part-min-width: initial;--part-min-height: initial;--part-max-width: initial;--part-max-height: initial;width:100%;height: fit-content;min-width: initial;min-height: initial;max-width: initial;max-height: initial;z-index: 0;top: 0px;left: 0px;display: block;} 
+@media screen and (max-width: 767px) and (min-width: 0px) {#app-root #part-92422e1d-9417-45a0-a752-ab48f0047913 #id-92422e1d-9417-45a0-a752-ab48f0047913.part-content {--part-width: 180px;--followers-width: 100%;--part-height: 35px;--followers-height: 100%;--part-min-width: initial;--part-min-height: initial;--part-max-width: initial;--part-max-height: initial;width:180px;height: 35px;min-width: initial;min-height: initial;max-width: initial;max-height: initial;z-index: 0;top: 0px;left: 0px;display: block;} 
+} 
+#app-root #part-92422e1d-9417-45a0-a752-ab48f0047913 #id-92422e1d-9417-45a0-a752-ab48f0047913.part-content {--title-text-align: center;
+padding-bottom: 30px;
+} 
+#app-root #part-eff353d8-ce45-4d41-a02d-d3ee0880095e #id-eff353d8-ce45-4d41-a02d-d3ee0880095e.part-content {--part-width: 100%;--followers-width: 100%;--part-height: fit-content;--followers-height: fit-content;--part-min-width: initial;--part-min-height: initial;--part-max-width: initial;--part-max-height: initial;width:100%;height: fit-content;min-width: initial;min-height: initial;max-width: initial;max-height: initial;z-index: 0;top: 0px;left: 0px;display: block;} 
+@media screen and (max-width: 767px) and (min-width: 0px) {#app-root #part-eff353d8-ce45-4d41-a02d-d3ee0880095e #id-eff353d8-ce45-4d41-a02d-d3ee0880095e.part-content {--part-width: 300px;--followers-width: 100%;--part-height: 300px;--followers-height: 100%;--part-min-width: initial;--part-min-height: initial;--part-max-width: initial;--part-max-height: initial;width:300px;height: 300px;min-width: initial;min-height: initial;max-width: initial;max-height: initial;z-index: 0;top: 10px;left: 16px;display: block;} 
+} 
+#app-root #part-eff353d8-ce45-4d41-a02d-d3ee0880095e > app-verticallist-part-front { display: contents;} 
+#app-root #id-eff353d8-ce45-4d41-a02d-d3ee0880095e {box-sizing: border-box;overflow-y: auto;overflow-x: hidden;display: flex;flex-direction: column !important;flex-wrap: nowrap;} 
+#app-root #part-eff353d8-ce45-4d41-a02d-d3ee0880095e #id-eff353d8-ce45-4d41-a02d-d3ee0880095e {padding: 20px;
+padding-top: 100px;
+} 
+#app-root #part-eff353d8-ce45-4d41-a02d-d3ee0880095e #id-eff353d8-ce45-4d41-a02d-d3ee0880095e {display: flex !important;gap: 10px;align-items: center;} 
+#app-root #id-eff353d8-ce45-4d41-a02d-d3ee0880095e > verticallist-part > * > .part-content,#app-root #id-eff353d8-ce45-4d41-a02d-d3ee0880095e > verticallist-part > app-template-part-front > app-template-front > template-part-template > .part-content { position: relative}#app-root #template-59ff90ee-06e8-4c5f-9089-30948892cfd0 {position: relative;z-index: 1;background-color:var(--primary-background-color);} 
+#app-root #part-43482293-b0b5-4b28-b2f1-e4f0beeece63 #id-43482293-b0b5-4b28-b2f1-e4f0beeece63.part-content {--part-width: 360px;--followers-width: 100%;--part-height: 230px;--followers-height: 100%;--part-min-width: initial;--part-min-height: initial;--part-max-width: initial;--part-max-height: initial;width:360px;height: 230px;flex-grow: 0.0;flex-shrink: 1.0;min-width: initial;min-height: initial;max-width: initial;max-height: initial;z-index: 0;top: 0px;left: 0px;display: block;} 
+#app-root #part-43482293-b0b5-4b28-b2f1-e4f0beeece63 #id-43482293-b0b5-4b28-b2f1-e4f0beeece63 {border-radius: 4px;
+font-style: var(--body-medium-font-style);
+font-family: var(--body-medium-font-family);
+font-size: var(--body-medium-font-size);
+font-weight: var(--body-medium-font-weight);
+color: var(--body-medium-font-color);
+} 
+#app-root #part-43482293-b0b5-4b28-b2f1-e4f0beeece63 #id-43482293-b0b5-4b28-b2f1-e4f0beeece63 p {margin: 0px;} 
+#app-root #part-5e36d36b-9867-4412-9705-8c412abdf2f8 #id-5e36d36b-9867-4412-9705-8c412abdf2f8.part-content {--part-width: 360px;--followers-width: 100%;--part-height: 360px;--followers-height: 100%;--part-min-width: initial;--part-min-height: initial;--part-max-width: initial;--part-max-height: initial;width:360px;height: 360px;flex-grow: 0.0;flex-shrink: 1.0;min-width: initial;min-height: initial;max-width: initial;max-height: initial;z-index: 0;top: 0px;left: 0px;display: block;} 
+#app-root #part-7c2dfb60-1026-4f28-b557-2cf0ae8b45a5 #id-7c2dfb60-1026-4f28-b557-2cf0ae8b45a5.part-content {--part-width: 402px;--followers-width: 100%;--part-height: 747px;--followers-height: 100%;--part-min-width: initial;--part-min-height: initial;--part-max-width: initial;--part-max-height: initial;width:402px;height: 747px;flex-grow: 1.0;flex-shrink: 1.0;min-width: initial;min-height: initial;max-width: initial;max-height: initial;z-index: 0;top: 102px;left: 1062px;display: block;} 
+#app-root #part-7c2dfb60-1026-4f28-b557-2cf0ae8b45a5 > app-verticallist-part-front { display: contents;} 
+#app-root #id-7c2dfb60-1026-4f28-b557-2cf0ae8b45a5 {box-sizing: border-box;overflow-y: auto;overflow-x: hidden;display: flex;flex-direction: column !important;flex-wrap: nowrap;} 
+#app-root #part-7c2dfb60-1026-4f28-b557-2cf0ae8b45a5 #id-7c2dfb60-1026-4f28-b557-2cf0ae8b45a5 {background-color: var(--secondary-background-color);
+padding: 20px;
+border-style: solid;
+border-color: var(--alternate-color);
+border-width: 1px;
+border-radius: 12px;
+overflow-x: visible;overflow-y: visible;} 
+#app-root #part-7c2dfb60-1026-4f28-b557-2cf0ae8b45a5 #id-7c2dfb60-1026-4f28-b557-2cf0ae8b45a5 {display: flex !important;gap: 10px;} 
+#app-root #id-7c2dfb60-1026-4f28-b557-2cf0ae8b45a5 > verticallist-part > * > .part-content,#app-root #id-7c2dfb60-1026-4f28-b557-2cf0ae8b45a5 > verticallist-part > app-template-part-front > app-template-front > template-part-template > .part-content { position: relative}#app-root #part-c03d78f5-379b-461f-ba50-c61c7605d619 #id-c03d78f5-379b-461f-ba50-c61c7605d619.part-content {--part-width: 100%;--followers-width: 100%;--part-height: 45px;--followers-height: 100%;--part-min-width: initial;--part-min-height: initial;--part-max-width: initial;--part-max-height: initial;width:100%;height: 45px;flex-grow: 1.0;flex-shrink: 1.0;min-width: initial;min-height: initial;max-width: initial;max-height: initial;z-index: null;top: 0px;left: 0px;display: block;} 
+#app-root #part-c03d78f5-379b-461f-ba50-c61c7605d619 #id-c03d78f5-379b-461f-ba50-c61c7605d619 {background-color: var(--primary-color);
+padding-right: 12px;
+padding-left: 12px;
+border-radius: 4px;
+font-style: var(--label-medium-font-style);
+font-family: var(--label-medium-font-family);
+font-size: var(--label-medium-font-size);
+font-weight: var(--label-medium-font-weight);
+color: var(--primary-background-color);
+} 
+#app-root #part-e75a41c5-f811-4546-baa0-9a718dfd4682 #id-e75a41c5-f811-4546-baa0-9a718dfd4682.part-content {--part-width: 100%;--followers-width: 100%;--part-height: fit-content;--followers-height: fit-content;--part-min-width: initial;--part-min-height: initial;--part-max-width: initial;--part-max-height: initial;width:100%;height: fit-content;flex-grow: 1.0;flex-shrink: 1.0;min-width: initial;min-height: initial;max-width: initial;max-height: initial;z-index: 0;top: 0px;left: 0px;display: block;} 
+#app-root #template-6e0026a8-ba22-461b-83c0-1c2fad83b30d {position: relative;z-index: 1;} 
+@media screen and (max-width: 767px) and (min-width: 0px) {#app-root #part-5d6f74a6-7a74-4174-b70f-eab236ef4bf0 #id-5d6f74a6-7a74-4174-b70f-eab236ef4bf0.part-content {--part-width: 100%;--followers-width: 100%;--part-height: 100%;--followers-height: 100%;--part-min-width: initial;--part-min-height: initial;--part-max-width: initial;--part-max-height: initial;width:100%;height: 100%;min-width: initial;min-height: initial;max-width: initial;max-height: initial;z-index: 0;top: 0px;left: 0px;display: block;} 
+} 
+@media screen and (max-width: 10000px) and (min-width: 1025px) {#app-root #part-5d6f74a6-7a74-4174-b70f-eab236ef4bf0 #id-5d6f74a6-7a74-4174-b70f-eab236ef4bf0.part-content {--part-width: 100%;--followers-width: 100%;--part-height: 100%;--followers-height: 100%;--part-min-width: initial;--part-min-height: 300px;--part-max-width: 400px;--part-max-height: 300px;width:100%;height: 100%;min-width: initial;min-height: 300px;max-width: 400px;max-height: 300px;z-index: 0;top: 0px;left: 0px;display: block;} 
+} 
+#app-root #part-ac8d14fd-b0f8-4d51-b5a1-0e60117cbc09 #id-ac8d14fd-b0f8-4d51-b5a1-0e60117cbc09.part-content {--part-width: 100%;--followers-width: 100%;--part-height: fit-content;--followers-height: fit-content;--part-min-width: initial;--part-min-height: initial;--part-max-width: initial;--part-max-height: initial;width:100%;height: fit-content;min-width: initial;min-height: initial;max-width: initial;max-height: initial;z-index: 0;top: 0px;left: 0px;display: block;} 
+@media screen and (max-width: 767px) and (min-width: 0px) {#app-root #part-ac8d14fd-b0f8-4d51-b5a1-0e60117cbc09 #id-ac8d14fd-b0f8-4d51-b5a1-0e60117cbc09.part-content {--part-width: 180px;--followers-width: 100%;--part-height: 35px;--followers-height: 100%;--part-min-width: initial;--part-min-height: initial;--part-max-width: initial;--part-max-height: initial;width:180px;height: 35px;min-width: initial;min-height: initial;max-width: initial;max-height: initial;z-index: 0;top: 0px;left: 0px;display: block;} 
+} 
+#app-root #part-ac8d14fd-b0f8-4d51-b5a1-0e60117cbc09 #id-ac8d14fd-b0f8-4d51-b5a1-0e60117cbc09.part-content {--title-text-align: center;
+padding-bottom: 30px;
+} 
+#app-root #part-e9bee65c-536d-4876-ab4d-4d660887bc4a #id-e9bee65c-536d-4876-ab4d-4d660887bc4a.part-content {--part-width: 100%;--followers-width: 100%;--part-height: fit-content;--followers-height: fit-content;--part-min-width: initial;--part-min-height: initial;--part-max-width: initial;--part-max-height: initial;width:100%;height: fit-content;min-width: initial;min-height: initial;max-width: initial;max-height: initial;z-index: 0;top: 0px;left: 0px;display: block;} 
+@media screen and (max-width: 767px) and (min-width: 0px) {#app-root #part-e9bee65c-536d-4876-ab4d-4d660887bc4a #id-e9bee65c-536d-4876-ab4d-4d660887bc4a.part-content {--part-width: 300px;--followers-width: 100%;--part-height: 300px;--followers-height: 100%;--part-min-width: initial;--part-min-height: initial;--part-max-width: initial;--part-max-height: initial;width:300px;height: 300px;min-width: initial;min-height: initial;max-width: initial;max-height: initial;z-index: 0;top: 10px;left: 16px;display: block;} 
+} 
+#app-root #part-e9bee65c-536d-4876-ab4d-4d660887bc4a > app-verticallist-part-front { display: contents;} 
+#app-root #id-e9bee65c-536d-4876-ab4d-4d660887bc4a {box-sizing: border-box;overflow-y: auto;overflow-x: hidden;display: flex;flex-direction: column !important;flex-wrap: nowrap;} 
+#app-root #part-e9bee65c-536d-4876-ab4d-4d660887bc4a #id-e9bee65c-536d-4876-ab4d-4d660887bc4a {padding: 20px;
+padding-top: 100px;
+} 
+#app-root #part-e9bee65c-536d-4876-ab4d-4d660887bc4a #id-e9bee65c-536d-4876-ab4d-4d660887bc4a {display: flex !important;gap: 10px;align-items: center;} 
+#app-root #id-e9bee65c-536d-4876-ab4d-4d660887bc4a > verticallist-part > * > .part-content,#app-root #id-e9bee65c-536d-4876-ab4d-4d660887bc4a > verticallist-part > app-template-part-front > app-template-front > template-part-template > .part-content { position: relative}#app-root #template-7e9d162f-5c07-41cc-95e1-0b4801c2be61 {position: relative;z-index: 1;} 
+#app-root #part-2a96f687-f803-47f1-b410-721e8c912bef #id-2a96f687-f803-47f1-b410-721e8c912bef.part-content {--part-width: 100%;--followers-width: 100%;--part-height: fit-content;--followers-height: fit-content;--part-min-width: initial;--part-min-height: initial;--part-max-width: initial;--part-max-height: initial;width:100%;height: fit-content;min-width: initial;min-height: initial;max-width: initial;max-height: initial;z-index: 0;top: 0px;left: 0px;display: block;} 
+@media screen and (max-width: 767px) and (min-width: 0px) {#app-root #part-2a96f687-f803-47f1-b410-721e8c912bef #id-2a96f687-f803-47f1-b410-721e8c912bef.part-content {--part-width: 180px;--followers-width: 100%;--part-height: 35px;--followers-height: 100%;--part-min-width: initial;--part-min-height: initial;--part-max-width: initial;--part-max-height: initial;width:180px;height: 35px;min-width: initial;min-height: initial;max-width: initial;max-height: initial;z-index: 0;top: 0px;left: 0px;display: block;} 
+} 
+#app-root #part-2a96f687-f803-47f1-b410-721e8c912bef #id-2a96f687-f803-47f1-b410-721e8c912bef.part-content {--title-text-align: center;
+padding-bottom: 30px;
+} 
+#app-root #part-7c1f17fc-28f5-4e26-add3-8db47b4b77b6 #id-7c1f17fc-28f5-4e26-add3-8db47b4b77b6.part-content {--part-width: 100%;--followers-width: 100%;--part-height: 100%;--followers-height: 100%;--part-min-width: initial;--part-min-height: 400px;--part-max-width: 400px;--part-max-height: 400px;width:100%;height: 100%;min-width: initial;min-height: 400px;max-width: 400px;max-height: 400px;z-index: 0;top: 0px;left: 0px;display: block;} 
+@media screen and (max-width: 767px) and (min-width: 0px) {#app-root #part-7c1f17fc-28f5-4e26-add3-8db47b4b77b6 #id-7c1f17fc-28f5-4e26-add3-8db47b4b77b6.part-content {--part-width: 100%;--followers-width: 100%;--part-height: 100%;--followers-height: 100%;--part-min-width: initial;--part-min-height: initial;--part-max-width: initial;--part-max-height: initial;width:100%;height: 100%;min-width: initial;min-height: initial;max-width: initial;max-height: initial;z-index: 0;top: 0px;left: 0px;display: block;} 
+} 
+@media screen and (max-width: 10000px) and (min-width: 1025px) {#app-root #part-7c1f17fc-28f5-4e26-add3-8db47b4b77b6 #id-7c1f17fc-28f5-4e26-add3-8db47b4b77b6.part-content {--part-width: 100%;--followers-width: 100%;--part-height: 100%;--followers-height: 100%;--part-min-width: initial;--part-min-height: 400px;--part-max-width: 400px;--part-max-height: 400px;width:100%;height: 100%;min-width: initial;min-height: 400px;max-width: 400px;max-height: 400px;z-index: 0;top: 0px;left: 0px;display: block;} 
+} 
+#app-root #part-7dd731ef-2107-4afd-aaf1-92a24a7dde55 #id-7dd731ef-2107-4afd-aaf1-92a24a7dde55.part-content {--part-width: 100%;--followers-width: 100%;--part-height: fit-content;--followers-height: fit-content;--part-min-width: initial;--part-min-height: initial;--part-max-width: initial;--part-max-height: initial;width:100%;height: fit-content;min-width: initial;min-height: initial;max-width: initial;max-height: initial;z-index: 0;top: 0px;left: 0px;display: block;} 
+@media screen and (max-width: 767px) and (min-width: 0px) {#app-root #part-7dd731ef-2107-4afd-aaf1-92a24a7dde55 #id-7dd731ef-2107-4afd-aaf1-92a24a7dde55.part-content {--part-width: 300px;--followers-width: 100%;--part-height: 300px;--followers-height: 100%;--part-min-width: initial;--part-min-height: initial;--part-max-width: initial;--part-max-height: initial;width:300px;height: 300px;min-width: initial;min-height: initial;max-width: initial;max-height: initial;z-index: 0;top: 10px;left: 16px;display: block;} 
+} 
+#app-root #part-7dd731ef-2107-4afd-aaf1-92a24a7dde55 > app-verticallist-part-front { display: contents;} 
+#app-root #id-7dd731ef-2107-4afd-aaf1-92a24a7dde55 {box-sizing: border-box;overflow-y: auto;overflow-x: hidden;display: flex;flex-direction: column !important;flex-wrap: nowrap;} 
+#app-root #part-7dd731ef-2107-4afd-aaf1-92a24a7dde55 #id-7dd731ef-2107-4afd-aaf1-92a24a7dde55 {padding: 20px;
+padding-top: 100px;
+} 
+#app-root #part-7dd731ef-2107-4afd-aaf1-92a24a7dde55 #id-7dd731ef-2107-4afd-aaf1-92a24a7dde55 {display: flex !important;gap: 10px;align-items: center;} 
+#app-root #id-7dd731ef-2107-4afd-aaf1-92a24a7dde55 > verticallist-part > * > .part-content,#app-root #id-7dd731ef-2107-4afd-aaf1-92a24a7dde55 > verticallist-part > app-template-part-front > app-template-front > template-part-template > .part-content { position: relative}#app-root #template-a6e56f06-559b-4103-bccb-714b8dac9b6e {position: relative;z-index: 1;} 
+#app-root #part-1e899a02-7219-4088-91e5-f236008d8796 #id-1e899a02-7219-4088-91e5-f236008d8796.part-content {--part-width: fit-content;--followers-width: fit-content;--part-height: fit-content;--followers-height: fit-content;--part-min-width: initial;--part-min-height: initial;--part-max-width: initial;--part-max-height: initial;width:fit-content;height: fit-content;flex-grow: 1.0;flex-shrink: 1.0;min-width: initial;min-height: initial;max-width: initial;max-height: initial;z-index: 0;top: 93px;left: 109px;display: block;} 
+#app-root #template-ac6b57fb-ddb1-46bb-8f63-d1273e9149bc {position: relative;z-index: 1;} 
+#app-root #part-f46329da-28b1-4983-82e7-362504b59e30 #id-f46329da-28b1-4983-82e7-362504b59e30.part-content {--part-width: 100%;--followers-width: 100%;--part-height: 100%;--followers-height: 100%;--part-min-width: initial;--part-min-height: initial;--part-max-width: initial;--part-max-height: initial;width:100%;height: 100%;min-width: initial;min-height: initial;max-width: initial;max-height: initial;z-index: 0;top: 0px;left: 0px;display: block;} 
+@media screen and (max-width: 767px) and (min-width: 0px) {#app-root #part-f46329da-28b1-4983-82e7-362504b59e30 #id-f46329da-28b1-4983-82e7-362504b59e30.part-content {--part-width: 360px;--followers-width: 100%;--part-height: 360px;--followers-height: 100%;--part-min-width: initial;--part-min-height: initial;--part-max-width: initial;--part-max-height: initial;width:360px;height: 360px;min-width: initial;min-height: initial;max-width: initial;max-height: initial;z-index: 0;top: 30px;left: 12px;display: block;} 
+} 
+#app-root #template-dfc00c47-62fb-4fbf-b2d7-8d1402c2491f {position: relative;z-index: 1;background-color:var(--primary-background-color);} 
+#app-root #part-7ff95dbb-883f-45ce-a7a1-672c3e49b055 #id-7ff95dbb-883f-45ce-a7a1-672c3e49b055.part-content {--part-width: 180px;--followers-width: 100%;--part-height: 45px;--followers-height: 100%;--part-min-width: initial;--part-min-height: initial;--part-max-width: initial;--part-max-height: initial;width:180px;height: 45px;flex-grow: 1.0;flex-shrink: 1.0;min-width: initial;min-height: initial;max-width: initial;max-height: initial;z-index: null;top: 356px;left: 614px;display: block;} 
+#app-root #part-7ff95dbb-883f-45ce-a7a1-672c3e49b055 #id-7ff95dbb-883f-45ce-a7a1-672c3e49b055 {background-color: var(--primary-color);
+padding-right: 12px;
+padding-left: 12px;
+border-radius: 4px;
+font-style: var(--label-medium-font-style);
+font-family: var(--label-medium-font-family);
+font-size: var(--label-medium-font-size);
+font-weight: var(--label-medium-font-weight);
+color: var(--primary-background-color);
+} 
+
+float-ui-content {
+    z-index: 999999;
+}
+
+help-icon {
+    cursor: pointer;
+}
+
+.error {
+    font-size: 12px;
+    color: red;
+    margin-bottom: 10px;
+}
+
+body {
+    --mat-form-field-error-text-color: var(--error-color);
+    --mdc-filled-text-field-error-caret-color: var(--error-color);
+    --mdc-filled-text-field-error-label-text-color: var(--error-color);
+    --mdc-filled-text-field-error-focus-label-text-color: var(--error-color);
+    --mdc-filled-text-field-error-hover-label-text-color: var(--error-color);
+    --mdc-filled-text-field-error-active-indicator-color: var(--error-color);
+    --mdc-filled-text-field-error-focus-active-indicator-color: var(--error-color);
+    --mdc-filled-text-field-error-hover-active-indicator-color: var(--error-color);
+    --mdc-outlined-text-field-error-caret-color: var(--error-color);
+    --mdc-outlined-text-field-error-focus-label-text-color: var(--error-color);
+    --mdc-outlined-text-field-error-label-text-color: var(--error-color);
+    --mdc-outlined-text-field-error-hover-label-text-color: var(--error-color);
+    --mdc-outlined-text-field-error-focus-outline-color: var(--error-color);
+    --mdc-outlined-text-field-error-hover-outline-color: var(--error-color);
+    --mdc-outlined-text-field-error-outline-color: var(--error-color);
+
+    --button-background-color: var(--accent-one-color);
+    --button-font-color: var(--label-medium-font-color);
+    --button-font-family: var(--label-medium-font-family);
+    --button-font-size: var(--label-medium-font-size);
+    --button-font-weight: var(--label-medium-font-weight);
+    --button-font-style: var(--label-medium-font-style);
+    --button-letter-spacing: var(--label-medium-letter-spacing);
+
+    --chip-label-text-font: 'Inter';
+    --chip-label-text-size: 12px;
+    --chip-label-text-weight: normal;
+    --chip-label-text-color: black;
+}
+
+img {
+    object-fit: var(--image-object-fit);
+    vertical-align: top;
+}
+
+app-image-part-front svg {
+    vertical-align: top;
+}
+
+img:hover {
+    object-fit: var(--image-hover-object-fit, var(--image-object-fit));
+}
+
+span.svg-image svg {
+    height: 100%;
+    width: 100%;
+}
+
+span.svg-image {
+    height: 100%;
+    width: 100%;
+    display: block;
+    color: var(--image-color);
+}
+
+span.svg-image:hover {
+    color: var(--image-hover-color, var(--image-color));
+}
+
+.mat-mdc-fab.mat-primary:hover, .mat-mdc-mini-fab.mat-primary:hover {
+    --mdc-fab-icon-color: var(--icon-button-hover-icon-color, var(--icon-button-icon-color));
+}
+
+.mat-mdc-fab.mat-primary, .mat-mdc-mini-fab.mat-primary {
+    --mdc-fab-icon-color: var(--icon-button-icon-color);
+}
+
+.mat-mdc-dialog-surface {
+    background: transparent !important;
+    box-shadow: none !important;
+    overflow-y: hidden !important;
+}
+
+mat-icon.part-content {
+    line-height: calc(var(--part-height) - (var(--part-padding) * 2));
+    --part-font-family: "Material Icons";
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ======= START: File Uploader Styles ======= */
+
+.file-uploader .file {
+    border-top-left-radius: var(--uploader-file-border-left-radius, var(--uploader-file-border-top-left-radius, var(--uploader-file-border-radius)));
+    border-bottom-left-radius: var(--uploader-file-border-left-radius, var(--uploader-file-border-bottom-left-radius, var(--uploader-file-border-radius)));
+    border-left-color: var(--uploader-file-border-left-color, var(--uploader-file-border-color));
+    border-left-style: var(--uploader-file-border-left-style, var(--uploader-file-border-style));
+    border-left-width: var(--uploader-file-border-left-width, var(--uploader-file-border-width));
+
+    border-top-right-radius: var(--uploader-file-border-right-radius, var(--uploader-file-border-top-right-radius, var(--uploader-file-border-radius)));
+    border-bottom-right-radius: var(--uploader-file-border-right-radius, var(--uploader-file-border-bottom-right-radius, var(--uploader-file-border-radius)));
+    border-right-color: var(--uploader-file-border-right-color, var(--uploader-file-border-color));
+    border-right-style: var(--uploader-file-border-right-style, var(--uploader-file-border-style));
+    border-right-width: var(--uploader-file-border-right-width, var(--uploader-file-border-width));
+
+    border-top-left-radius: var(--uploader-file-border-top-radius, var(--uploader-file-border-top-left-radius, var(--uploader-file-border-radius)));
+    border-top-right-radius: var(--uploader-file-border-top-radius, var(--uploader-file-border-top-right-radius, var(--uploader-file-border-radius)));
+    border-top-color: var(--uploader-file-border-top-color, var(--uploader-file-border-color));
+    border-top-style: var(--uploader-file-border-top-style, var(--uploader-file-border-style));
+    border-top-width: var(--uploader-file-border-top-width, var(--uploader-file-border-width));
+
+    border-bottom-left-radius: var(--uploader-file-border-bottom-radius, var(--uploader-file-border-bottom-left-radius, var(--uploader-file-border-radius)));
+    border-bottom-right-radius: var(--uploader-file-border-bottom-radius, var(--uploader-file-border-bottom-right-radius, var(--uploader-file-border-radius)));
+    border-bottom-color: var(--uploader-file-border-bottom-color, var(--uploader-file-border-color));
+    border-bottom-style: var(--uploader-file-border-bottom-style, var(--uploader-file-border-style));
+    border-bottom-width: var(--uploader-file-border-bottom-width, var(--uploader-file-border-width));
+
+    margin-top: var(--uploader-file-margin-top, var(--uploader-file-margin));
+    margin-right: var(--uploader-file-margin-right, var(--uploader-file-margin));
+    margin-bottom: var(--uploader-file-margin-bottom, var(--uploader-file-margin));
+    margin-left: var(--uploader-file-margin-left, var(--uploader-file-margin));
+
+    padding-top: var(--uploader-file-padding-top, var(--uploader-file-padding));
+    padding-right: var(--uploader-file-padding-right, var(--uploader-file-padding));
+    padding-bottom: var(--uploader-file-padding-bottom, var(--uploader-file-padding));
+    padding-left: var(--uploader-file-padding-left, var(--uploader-file-padding));
+
+    font-style: var(--uploader-file-font-style);
+    font-family: var(--uploader-file-font-family);
+    font-size: var(--uploader-file-font-size);
+    font-weight: var(--uploader-file-font-weight);
+    color: var(--uploader-file-color);
+    line-height: var(--uploader-file-line-height);
+    letter-spacing: var(--uploader-file-letter-spacing);
+    font-stretch: var(--uploader-file-font-stretch);
+    font-variant: var(--uploader-file-font-variant);
+    font-variant-caps: var(--uploader-file-font-variant-caps);
+    text-align: var(--uploader-file-text-align);
+    white-space: var(--uploader-file-white-space);
+    word-break: var(--uploader-file-word-break);
+
+    background-color: var(--uploader-file-background-color);
+}
+
+.file-uploader .file:hover {
+
+    border-top-left-radius: var(--uploader-file-hover-border-left-radius, var(--uploader-file-hover-border-radius, var(--uploader-file-border-left-radius, var(--uploader-file-border-radius))));
+    border-bottom-left-radius: var(--uploader-file-hover-border-left-radius, var(--uploader-file-hover-border-radius, var(--uploader-file-border-left-radius, var(--uploader-file-border-radius))));
+    border-left-color: var(--uploader-file-hover-border-left-color, var(--uploader-file-hover-border-color, var(--uploader-file-border-left-color, var(--uploader-file-border-color))));
+    border-left-style: var(--uploader-file-hover-border-left-style, var(--uploader-file-hover-border-style, var(--uploader-file-border-left-style, var(--uploader-file-border-style))));
+    border-left-width: var(--uploader-file-hover-border-left-width, var(--uploader-file-hover-border-width, var(--uploader-file-border-left-width, var(--uploader-file-border-width))));
+
+
+    border-top-right-radius: var(--uploader-file-hover-border-right-radius, var(--uploader-file-hover-border-radius, var(--uploader-file-border-right-radius, var(--uploader-file-border-radius))));
+    border-bottom-right-radius: var(--uploader-file-hover-border-right-radius, var(--uploader-file-hover-border-radius, var(--uploader-file-border-right-radius, var(--uploader-file-border-radius))));
+    border-right-color: var(--uploader-file-hover-border-right-color, var(--uploader-file-hover-border-color, var(--uploader-file-border-right-color, var(--uploader-file-border-color))));
+    border-right-style: var(--uploader-file-hover-border-right-style, var(--uploader-file-hover-border-style, var(--uploader-file-border-right-style, var(--uploader-file-border-style))));
+    border-right-width: var(--uploader-file-hover-border-right-width, var(--uploader-file-hover-border-width, var(--uploader-file-border-right-width, var(--uploader-file-border-width))));
+
+
+    border-top-left-radius: var(--uploader-file-hover-border-top-radius, var(--uploader-file-hover-border-radius, var(--uploader-file-border-top-radius, var(--uploader-file-border-radius))));
+    border-top-right-radius: var(--uploader-file-hover-border-top-radius, var(--uploader-file-hover-border-radius, var(--uploader-file-border-top-radius, var(--uploader-file-border-radius))));
+    border-top-color: var(--uploader-file-hover-border-top-color, var(--uploader-file-hover-border-color, var(--uploader-file-border-top-color, var(--uploader-file-border-color))));
+    border-top-style: var(--uploader-file-hover-border-top-style, var(--uploader-file-hover-border-style, var(--uploader-file-border-top-style, var(--uploader-file-border-style))));
+    border-top-width: var(--uploader-file-hover-border-top-width, var(--uploader-file-hover-border-width, var(--uploader-file-border-top-width, var(--uploader-file-border-width))));
+
+    border-bottom-left-radius: var(--uploader-file-hover-border-bottom-radius, var(--uploader-file-hover-border-radius, var(--uploader-file-border-bottom-radius, var(--uploader-file-border-radius))));
+    border-bottom-right-radius: var(--uploader-file-hover-border-bottom-radius, var(--uploader-file-hover-border-radius, var(--uploader-file-border-bottom-radius, var(--uploader-file-border-radius))));
+    border-bottom-color: var(--uploader-file-hover-border-bottom-color, var(--uploader-file-hover-border-color, var(--uploader-file-border-bottom-color, var(--uploader-file-border-color))));
+    border-bottom-style: var(--uploader-file-hover-border-bottom-style, var(--uploader-file-hover-border-style, var(--uploader-file-border-bottom-style, var(--uploader-file-border-style))));
+    border-bottom-width: var(--uploader-file-hover-border-bottom-width, var(--uploader-file-hover-border-width, var(--uploader-file-border-bottom-width, var(--uploader-file-border-width))));
+
+    margin-top: var(--uploader-file-hover-margin-top, var(--uploader-file-hover-margin, var(--uploader-file-margin-top, var(--uploader-file-margin))));
+    margin-right: var(--uploader-file-hover-margin-right, var(--uploader-file-hover-margin, var(--uploader-file-margin-right, var(--uploader-file-margin))));
+    margin-bottom: var(--uploader-file-hover-margin-bottom, var(--uploader-file-hover-margin, var(--uploader-file-margin-bottom, var(--uploader-file-margin))));
+    margin-left: var(--uploader-file-hover-margin-left, var(--uploader-file-hover-margin, var(--uploader-file-margin-left, var(--uploader-file-margin))));
+
+    padding-top: var(--uploader-file-hover-padding-top, var(--uploader-file-hover-padding, var(--uploader-file-padding-top, var(--uploader-file-padding))));
+    padding-right: var(--uploader-file-hover-padding-right, var(--uploader-file-hover-padding, var(--uploader-file-padding-right, var(--uploader-file-padding))));
+    padding-bottom: var(--uploader-file-hover-padding-bottom, var(--uploader-file-hover-padding, var(--uploader-file-padding-bottom, var(--uploader-file-padding))));
+    padding-left: var(--uploader-file-hover-padding-left, var(--uploader-file-hover-padding, var(--uploader-file-padding-left, var(--uploader-file-padding))));
+
+    font-style: var(--uploader-file-hover-font-style, var(--uploader-file-font-style));
+    font-family: var(--uploader-file-hover-font-family, var(--uploader-file-font-family));
+    font-size: var(--uploader-file-hover-font-size, var(--uploader-file-font-size));
+    font-weight: var(--uploader-file-hover-font-weight, var(--uploader-file-font-weight));
+    color: var(--uploader-file-hover-color, var(--uploader-file-color));
+    line-height: var(--uploader-file-hover-line-height, var(--uploader-file-line-height));
+    letter-spacing: var(--uploader-file-hover-letter-spacing, var(--uploader-file-letter-spacing));
+    font-stretch: var(--uploader-file-hover-font-stretch, var(--uploader-file-font-stretch));
+    font-variant: var(--uploader-file-hover-font-variant, var(--uploader-file-font-variant));
+    font-variant-caps: var(--uploader-file-hover-font-variant-caps, var(--uploader-file-font-variant-caps));
+    text-align: var(--uploader-file-hover-text-align, var(--uploader-file-text-align));
+    white-space: var(--uploader-file-hover-white-space, var(--uploader-file-white-space));
+    word-break: var(--uploader-file-hover-word-break, var(--uploader-file-word-break));
+
+    background-color: var(--uploader-file-hover-background-color, var(--uploader-file-background-color));
+}
+
+.file-uploader .drop-container {
+
+    border-top-left-radius: var(--uploader-dropzone-border-left-radius, var(--uploader-dropzone-border-top-left-radius, var(--uploader-dropzone-border-radius)));
+    border-top-left-radius: var(--uploader-dropzone-border-left-radius, var(--uploader-dropzone-border-top-left-radius, var(--uploader-dropzone-border-radius)));
+    border-bottom-left-radius: var(--uploader-dropzone-border-left-radius, var(--uploader-dropzone-border-bottom-left-radius, var(--uploader-dropzone-border-radius)));
+    border-left-color: var(--uploader-dropzone-border-left-color, var(--uploader-dropzone-border-color));
+    border-left-style: var(--uploader-dropzone-border-left-style, var(--uploader-dropzone-border-style));
+    border-left-width: var(--uploader-dropzone-border-left-width, var(--uploader-dropzone-border-width));
+
+    border-top-right-radius: var(--uploader-dropzone-border-right-radius, var(--uploader-dropzone-border-top-right-radius, var(--uploader-dropzone-border-radius)));
+    border-bottom-right-radius: var(--uploader-dropzone-border-right-radius, var(--uploader-dropzone-border-bottom-right-radius, var(--uploader-dropzone-border-radius)));
+    border-right-color: var(--uploader-dropzone-border-right-color, var(--uploader-dropzone-border-color));
+    border-right-style: var(--uploader-dropzone-border-right-style, var(--uploader-dropzone-border-style));
+    border-right-width: var(--uploader-dropzone-border-right-width, var(--uploader-dropzone-border-width));
+
+    border-top-left-radius: var(--uploader-dropzone-border-top-radius, var(--uploader-dropzone-border-top-left-radius, var(--uploader-dropzone-border-radius)));
+    border-top-right-radius: var(--uploader-dropzone-border-top-radius, var(--uploader-dropzone-border-top-right-radius, var(--uploader-dropzone-border-radius)));
+    border-top-color: var(--uploader-dropzone-border-top-color, var(--uploader-dropzone-border-color));
+    border-top-style: var(--uploader-dropzone-border-top-style, var(--uploader-dropzone-border-style));
+    border-top-width: var(--uploader-dropzone-border-top-width, var(--uploader-dropzone-border-width));
+
+    border-bottom-left-radius: var(--uploader-dropzone-border-bottom-radius, var(--uploader-dropzone-border-bottom-left-radius, var(--uploader-dropzone-border-radius)));
+    border-bottom-right-radius: var(--uploader-dropzone-border-bottom-radius, var(--uploader-dropzone-border-bottom-right-radius, var(--uploader-dropzone-border-radius)));
+    border-bottom-color: var(--uploader-dropzone-border-bottom-color, var(--uploader-dropzone-border-color));
+    border-bottom-style: var(--uploader-dropzone-border-bottom-style, var(--uploader-dropzone-border-style));
+    border-bottom-width: var(--uploader-dropzone-border-bottom-width, var(--uploader-dropzone-border-width));
+
+    margin-top: var(--uploader-dropzone-margin-top, var(--uploader-dropzone-margin));
+    margin-right: var(--uploader-dropzone-margin-right, var(--uploader-dropzone-margin));
+    margin-bottom: var(--uploader-dropzone-margin-bottom, var(--uploader-dropzone-margin));
+    margin-left: var(--uploader-dropzone-margin-left, var(--uploader-dropzone-margin));
+
+    padding-top: var(--uploader-dropzone-padding-top, var(--uploader-dropzone-padding));
+    padding-right: var(--uploader-dropzone-padding-right, var(--uploader-dropzone-padding));
+    padding-bottom: var(--uploader-dropzone-padding-bottom, var(--uploader-dropzone-padding));
+    padding-left: var(--uploader-dropzone-padding-left, var(--uploader-dropzone-padding));
+
+    font-style: var(--uploader-dropzone-font-style);
+    font-family: var(--uploader-dropzone-font-family);
+    font-size: var(--uploader-dropzone-font-size);
+    font-weight: var(--uploader-dropzone-font-weight);
+    color: var(--uploader-dropzone-color);
+    line-height: var(--uploader-dropzone-line-height);
+    letter-spacing: var(--uploader-dropzone-letter-spacing);
+    font-stretch: var(--uploader-dropzone-font-stretch);
+    font-variant: var(--uploader-dropzone-font-variant);
+    font-variant-caps: var(--uploader-dropzone-font-variant-caps);
+    text-align: var(--uploader-dropzone-text-align);
+    white-space: var(--uploader-dropzone-white-space);
+    word-break: var(--uploader-dropzone-word-break);
+
+    text-decoration-line: var(-uploader-dropzone-text-decoration-line);
+    text-decoration-style: var(-uploader-dropzone-text-decoration-style);
+    text-decoration-color: var(-uploader-dropzone-text-decoration-color);
+    text-decoration-thickness: var(-uploader-dropzone-text-decoration-thickness);
+
+    background-color: var(--uploader-dropzone-background-color);
+}
+
+.file-uploader .drop-container:hover {
+    border-top-left-radius: var(--uploader-dropzone-hover-border-left-radius, var(--uploader-dropzone-hover-border-radius, var(--uploader-dropzone-border-left-radius, var(--uploader-dropzone-border-radius))));
+    border-bottom-left-radius: var(--uploader-dropzone-hover-border-left-radius, var(--uploader-dropzone-hover-border-radius, var(--uploader-dropzone-border-left-radius, var(--uploader-dropzone-border-radius))));
+    border-left-color: var(--uploader-dropzone-hover-border-left-color, var(--uploader-dropzone-hover-border-color, var(--uploader-dropzone-border-left-color, var(--uploader-dropzone-border-color))));
+    border-left-style: var(--uploader-dropzone-hover-border-left-style, var(--uploader-dropzone-hover-border-style, var(--uploader-dropzone-border-left-style, var(--uploader-dropzone-border-style))));
+    border-left-width: var(--uploader-dropzone-hover-border-left-width, var(--uploader-dropzone-hover-border-width, var(--uploader-dropzone-border-left-width, var(--uploader-dropzone-border-width))));
+
+    border-top-right-radius: var(--uploader-dropzone-hover-border-right-radius, var(--uploader-dropzone-hover-border-radius, var(--uploader-dropzone-border-right-radius, var(--uploader-dropzone-border-radius))));
+    border-bottom-right-radius: var(--uploader-dropzone-hover-border-right-radius, var(--uploader-dropzone-hover-border-radius, var(--uploader-dropzone-border-right-radius, var(--uploader-dropzone-border-radius))));
+    border-right-color: var(--uploader-dropzone-hover-border-right-color, var(--uploader-dropzone-hover-border-color, var(--uploader-dropzone-border-right-color, var(--uploader-dropzone-border-color))));
+    border-right-style: var(--uploader-dropzone-hover-border-right-style, var(--uploader-dropzone-hover-border-style, var(--uploader-dropzone-border-right-style, var(--uploader-dropzone-border-style))));
+    border-right-width: var(--uploader-dropzone-hover-border-right-width, var(--uploader-dropzone-hover-border-width, var(--uploader-dropzone-border-right-width, var(--uploader-dropzone-border-width))));
+
+    border-top-left-radius: var(--uploader-dropzone-hover-border-top-radius, var(--uploader-dropzone-hover-border-radius, var(--uploader-dropzone-border-top-radius, var(--uploader-dropzone-border-radius))));
+    border-top-right-radius: var(--uploader-dropzone-hover-border-top-radius, var(--uploader-dropzone-hover-border-radius, var(--uploader-dropzone-border-top-radius, var(--uploader-dropzone-border-radius))));
+    border-top-color: var(--uploader-dropzone-hover-border-top-color, var(--uploader-dropzone-hover-border-color, var(--uploader-dropzone-border-top-color, var(--uploader-dropzone-border-color))));
+    border-top-style: var(--uploader-dropzone-hover-border-top-style, var(--uploader-dropzone-hover-border-style, var(--uploader-dropzone-border-top-style, var(--uploader-dropzone-border-style))));
+    border-top-width: var(--uploader-dropzone-hover-border-top-width, var(--uploader-dropzone-hover-border-width, var(--uploader-dropzone-border-top-width, var(--uploader-dropzone-border-width))));
+
+    border-bottom-left-radius: var(--uploader-dropzone-hover-border-bottom-radius, var(--uploader-dropzone-hover-border-radius, var(--uploader-dropzone-border-bottom-radius, var(--uploader-dropzone-border-radius))));
+    border-bottom-right-radius: var(--uploader-dropzone-hover-border-bottom-radius, var(--uploader-dropzone-hover-border-radius, var(--uploader-dropzone-border-bottom-radius, var(--uploader-dropzone-border-radius))));
+    border-bottom-color: var(--uploader-dropzone-hover-border-bottom-color, var(--uploader-dropzone-hover-border-color, var(--uploader-dropzone-border-bottom-color, var(--uploader-dropzone-border-color))));
+    border-bottom-style: var(--uploader-dropzone-hover-border-bottom-style, var(--uploader-dropzone-hover-border-style, var(--uploader-dropzone-border-bottom-style, var(--uploader-dropzone-border-style))));
+    border-bottom-width: var(--uploader-dropzone-hover-border-bottom-width, var(--uploader-dropzone-hover-border-width, var(--uploader-dropzone-border-bottom-width, var(--uploader-dropzone-border-width))));
+
+    margin-top: var(--uploader-dropzone-hover-margin-top, var(--uploader-dropzone-hover-margin, var(--uploader-dropzone-margin-top, var(--uploader-dropzone-margin))));
+    margin-right: var(--uploader-dropzone-hover-margin-right, var(--uploader-dropzone-hover-margin, var(--uploader-dropzone-margin-right, var(--uploader-dropzone-margin))));
+    margin-bottom: var(--uploader-dropzone-hover-margin-bottom, var(--uploader-dropzone-hover-margin, var(--uploader-dropzone-margin-bottom, var(--uploader-dropzone-margin))));
+    margin-left: var(--uploader-dropzone-hover-margin-left, var(--uploader-dropzone-hover-margin, var(--uploader-dropzone-margin-left, var(--uploader-dropzone-margin))));
+
+    padding-top: var(--uploader-dropzone-hover-padding-top, var(--uploader-dropzone-hover-padding, var(--uploader-dropzone-padding-top, var(--uploader-dropzone-padding))));
+    padding-right: var(--uploader-dropzone-hover-padding-right, var(--uploader-dropzone-hover-padding, var(--uploader-dropzone-padding-right, var(--uploader-dropzone-padding))));
+    padding-bottom: var(--uploader-dropzone-hover-padding-bottom, var(--uploader-dropzone-hover-padding, var(--uploader-dropzone-padding-bottom, var(--uploader-dropzone-padding))));
+    padding-left: var(--uploader-dropzone-hover-padding-left, var(--uploader-dropzone-hover-padding, var(--uploader-dropzone-padding-left, var(--uploader-dropzone-padding))));
+
+    font-style: var(--uploader-dropzone-hover-font-style, var(--uploader-dropzone-font-style));
+    font-family: var(--uploader-dropzone-hover-font-family, var(--uploader-dropzone-font-family));
+    font-size: var(--uploader-dropzone-hover-font-size, var(--uploader-dropzone-font-size));
+    font-weight: var(--uploader-dropzone-hover-font-weight, var(--uploader-dropzone-font-weight));
+    color: var(--uploader-dropzone-hover-color, var(--uploader-dropzone-color));
+    line-height: var(--uploader-dropzone-hover-line-height, var(--uploader-dropzone-line-height));
+    letter-spacing: var(--uploader-dropzone-hover-letter-spacing, var(--uploader-dropzone-letter-spacing));
+    font-stretch: var(--uploader-dropzone-hover-font-stretch, var(--uploader-dropzone-font-stretch));
+    font-variant: var(--uploader-dropzone-hover-font-variant, var(--uploader-dropzone-font-variant));
+    font-variant-caps: var(--uploader-dropzone-hover-font-variant-caps, var(--uploader-dropzone-font-variant-caps));
+    text-align: var(--uploader-dropzone-hover-text-align, var(--uploader-dropzone-text-align));
+    white-space: var(--uploader-dropzone-hover-white-space, var(--uploader-dropzone-white-space));
+    word-break: var(--uploader-dropzone-hover-word-break, var(--uploader-dropzone-word-break));
+
+    text-decoration-line: var(-uploader-dropzone-hover-text-decoration-line, var(-uploader-dropzone-text-decoration-line));
+    text-decoration-style: var(-uploader-dropzone-hover-text-decoration-style, var(-uploader-dropzone-text-decoration-style));
+    text-decoration-color: var(-uploader-dropzone-hover-text-decoration-color, var(-uploader-dropzone-text-decoration-color));
+    text-decoration-thickness: var(-uploader-dropzone-hover-text-decoration-thickness, var(-uploader-dropzone-text-decoration-thickness));
+
+    background-color: var(--uploader-dropzone-hover-background-color, var(--uploader-dropzone-background-color));
+}
+
+.file-uploader button.mdc-button {
+    --mdc-protected-button-container-color: var(--uploader-button-background-color);
+    --mdc-protected-button-label-text-color: var(--uploader-button-color);
+    --mdc-typography-button-font-family: var(--uploader-button-font-family);
+    --mdc-typography-button-font-size: var(--uploader-button-font-size);
+    --mdc-typography-button-font-weight: var(--uploader-button-font-weight);
+    --mdc-typography-button-letter-spacing: var(--uploader-button-letter-spacing);
+    --mdc-typography-button-line-height: var(--uploader-button-text-line-height);
+
+    font-style: var(--uploader-button-font-style);
+
+    border-top-left-radius: var(--uploader-button-border-left-radius, var(--uploader-button-border-top-left-radius, var(--uploader-button-border-radius)));
+    border-bottom-left-radius: var(--uploader-button-border-left-radius, var(--uploader-button-border-bottom-left-radius, var(--uploader-button-border-radius)));
+    border-left-color: var(--uploader-button-border-left-color, var(--uploader-button-border-color));
+    border-left-style: var(--uploader-button-border-left-style, var(--uploader-button-border-style));
+    border-left-width: var(--uploader-button-border-left-width, var(--uploader-button-border-width));
+
+    border-top-right-radius: var(--uploader-button-border-right-radius, var(--uploader-button-border-top-right-radius, var(--uploader-button-border-radius)));
+    border-bottom-right-radius: var(--uploader-button-border-right-radius, var(--uploader-button-border-bottom-right-radius, var(--uploader-button-border-radius)));
+    border-right-color: var(--uploader-button-border-right-color, var(--uploader-button-border-color));
+    border-right-style: var(--uploader-button-border-right-style, var(--uploader-button-border-style));
+    border-right-width: var(--uploader-button-border-right-width, var(--uploader-button-border-width));
+
+    border-top-left-radius: var(--uploader-button-border-top-radius, var(--uploader-button-border-top-left-radius, var(--uploader-button-border-radius)));
+    border-top-right-radius: var(--uploader-button-border-top-radius, var(--uploader-button-border-top-right-radius, var(--uploader-button-border-radius)));
+    border-top-color: var(--uploader-button-border-top-color, var(--uploader-button-border-color));
+    border-top-style: var(--uploader-button-border-top-style, var(--uploader-button-border-style));
+    border-top-width: var(--uploader-button-border-top-width, var(--uploader-button-border-width));
+
+    border-bottom-left-radius: var(--uploader-button-border-bottom-radius, var(--uploader-button-border-bottom-left-radius, var(--uploader-button-border-radius)));
+    border-bottom-right-radius: var(--uploader-button-border-bottom-radius, var(--uploader-button-border-bottom-right-radius, var(--uploader-button-border-radius)));
+    border-bottom-color: var(--uploader-button-border-bottom-color, var(--uploader-button-border-color));
+    border-bottom-style: var(--uploader-button-border-bottom-style, var(--uploader-button-border-style));
+    border-bottom-width: var(--uploader-button-border-bottom-width, var(--uploader-button-border-width));
+
+    margin-top: var(--uploader-button-margin-top, var(--uploader-button-margin));
+    margin-right: var(--uploader-button-margin-right, var(--uploader-button-margin));
+    margin-bottom: var(--uploader-button-margin-bottom, var(--uploader-button-margin));
+    margin-left: var(--uploader-button-margin-left, var(--uploader-button-margin));
+
+    padding-top: var(--uploader-button-padding-top, var(--uploader-button-padding));
+    padding-right: var(--uploader-button-padding-right, var(--uploader-button-padding));
+    padding-bottom: var(--uploader-button-padding-bottom, var(--uploader-button-padding));
+    padding-left: var(--uploader-button-padding-left, var(--uploader-button-padding));
+
+}
+
+.file-uploader button.mat-raised-button {
+    --mdc-protected-button-container-color: var(--uploader-button-background-color);
+    --mdc-protected-button-label-text-color: var(--uploader-button-color);
+    --mdc-typography-button-font-family: var(--uploader-button-font-family);
+    --mdc-typography-button-font-size: var(--uploader-button-font-size);
+    --mdc-typography-button-font-weight: var(--uploader-button-font-weight);
+    --mdc-typography-button-letter-spacing: var(--uploader-button-letter-spacing);
+    --mdc-typography-button-line-height: var(--uploader-button-text-line-height);
+
+    font-style: var(--uploader-button-font-style);
+
+    border-top-left-radius: var(--uploader-button-border-left-radius, var(--uploader-button-border-top-left-radius, var(--uploader-button-border-radius)));
+    border-bottom-left-radius: var(--uploader-button-border-left-radius, var(--uploader-button-border-bottom-left-radius, var(--uploader-button-border-radius)));
+    border-left-color: var(--uploader-button-border-left-color, var(--uploader-button-border-color));
+    border-left-style: var(--uploader-button-border-left-style, var(--uploader-button-border-style));
+    border-left-width: var(--uploader-button-border-left-width, var(--uploader-button-border-width));
+
+    border-top-right-radius: var(--uploader-button-border-right-radius, var(--uploader-button-border-top-right-radius, var(--uploader-button-border-radius)));
+    border-bottom-right-radius: var(--uploader-button-border-right-radius, var(--uploader-button-border-bottom-right-radius, var(--uploader-button-border-radius)));
+    border-right-color: var(--uploader-button-border-right-color, var(--uploader-button-border-color));
+    border-right-style: var(--uploader-button-border-right-style, var(--uploader-button-border-style));
+    border-right-width: var(--uploader-button-border-right-width, var(--uploader-button-border-width));
+
+    border-top-left-radius: var(--uploader-button-border-top-radius, var(--uploader-button-border-top-left-radius, var(--uploader-button-border-radius)));
+    border-top-right-radius: var(--uploader-button-border-top-radius, var(--uploader-button-border-top-right-radius, var(--uploader-button-border-radius)));
+    border-top-color: var(--uploader-button-border-top-color, var(--uploader-button-border-color));
+    border-top-style: var(--uploader-button-border-top-style, var(--uploader-button-border-style));
+    border-top-width: var(--uploader-button-border-top-width, var(--uploader-button-border-width));
+
+    border-bottom-left-radius: var(--uploader-button-border-bottom-radius, var(--uploader-button-border-bottom-left-radius, var(--uploader-button-border-radius)));
+    border-bottom-right-radius: var(--uploader-button-border-bottom-radius, var(--uploader-button-border-bottom-right-radius, var(--uploader-button-border-radius)));
+    border-bottom-color: var(--uploader-button-border-bottom-color, var(--uploader-button-border-color));
+    border-bottom-style: var(--uploader-button-border-bottom-style, var(--uploader-button-border-style));
+    border-bottom-width: var(--uploader-button-border-bottom-width, var(--uploader-button-border-width));
+
+    margin-top: var(--uploader-button-margin-top, var(--uploader-button-margin));
+    margin-right: var(--uploader-button-margin-right, var(--uploader-button-margin));
+    margin-bottom: var(--uploader-button-margin-bottom, var(--uploader-button-margin));
+    margin-left: var(--uploader-button-margin-left, var(--uploader-button-margin));
+
+    padding-top: var(--uploader-button-padding-top, var(--uploader-button-padding));
+    padding-right: var(--uploader-button-padding-right, var(--uploader-button-padding));
+    padding-bottom: var(--uploader-button-padding-bottom, var(--uploader-button-padding));
+    padding-left: var(--uploader-button-padding-left, var(--uploader-button-padding));
+
+}
+
+.file-uploader button.mdc-button:hover {
+    --mdc-protected-button-container-color: var(--uploader-button-hover-background-color, var(--uploader-button-background-color));
+    --mdc-protected-button-label-text-color: var(--uploader-button-hover-color, var(--uploader-button-color));
+    --mdc-typography-button-font-family: var(--uploader-button-hover-font-family, var(--uploader-button-font-family));
+    --mdc-typography-button-font-size: var(--uploader-button-hover-font-size, var(--uploader-button-font-size));
+    --mdc-typography-button-font-weight: var(--uploader-button-hover-font-weight, var(--uploader-button-font-weight));
+    --mdc-typography-button-letter-spacing: var(--uploader-button-hover-letter-spacing, var(--uploader-button-letter-spacing));
+    --mdc-typography-button-line-height: var(--uploader-button-hover-text-line-height, var(--uploader-button-text-line-height));
+
+    font-style: var(--uploader-button-hover-font-style, var(--uploader-button-hover-style));
+
+    border-top-left-radius: var(--uploader-button-hover-border-left-radius, var(--uploader-button-hover-border-radius, var(--uploader-button-border-left-radius, var(--uploader-button-border-radius))));
+    border-bottom-left-radius: var(--uploader-button-hover-border-left-radius, var(--uploader-button-hover-border-radius, var(--uploader-button-border-left-radius, var(--uploader-button-border-radius))));
+    border-left-color: var(--uploader-button-hover-border-left-color, var(--uploader-button-hover-border-color, var(--uploader-button-border-left-color, var(--uploader-button-border-color))));
+    border-left-style: var(--uploader-button-hover-border-left-style, var(--uploader-button-hover-border-style, var(--uploader-button-border-left-style, var(--uploader-button-border-style))));
+    border-left-width: var(--uploader-button-hover-border-left-width, var(--uploader-button-hover-border-width, var(--uploader-button-border-left-width, var(--uploader-button-border-width))));
+
+    border-top-right-radius: var(--uploader-button-hover-border-right-radius, var(--uploader-button-hover-border-radius, var(--uploader-button-border-right-radius, var(--uploader-button-border-radius))));
+    border-bottom-right-radius: var(--uploader-button-hover-border-right-radius, var(--uploader-button-hover-border-radius, var(--uploader-button-border-right-radius, var(--uploader-button-border-radius))));
+    border-right-color: var(--uploader-button-hover-border-right-color, var(--uploader-button-hover-border-color, var(--uploader-button-border-right-color, var(--uploader-button-border-color))));
+    border-right-style: var(--uploader-button-hover-border-right-style, var(--uploader-button-hover-border-style, var(--uploader-button-border-right-style, var(--uploader-button-border-style))));
+    border-right-width: var(--uploader-button-hover-border-right-width, var(--uploader-button-hover-border-width, var(--uploader-button-border-right-width, var(--uploader-button-border-width))));
+
+    border-top-left-radius: var(--uploader-button-hover-border-top-radius, var(--uploader-button-hover-border-radius, var(--uploader-button-border-top-radius, var(--uploader-button-border-radius))));
+    border-top-right-radius: var(--uploader-button-hover-border-top-radius, var(--uploader-button-hover-border-radius, var(--uploader-button-border-top-radius, var(--uploader-button-border-radius))));
+    border-top-color: var(--uploader-button-hover-border-top-color, var(--uploader-button-hover-border-color, var(--uploader-button-border-top-color, var(--uploader-button-border-color))));
+    border-top-style: var(--uploader-button-hover-border-top-style, var(--uploader-button-hover-border-style, var(--uploader-button-border-top-style, var(--uploader-button-border-style))));
+    border-top-width: var(--uploader-button-hover-border-top-width, var(--uploader-button-hover-border-width, var(--uploader-button-border-top-width, var(--uploader-button-border-width))));
+
+    border-bottom-left-radius: var(--uploader-button-hover-border-bottom-radius, var(--uploader-button-hover-border-radius, var(--uploader-dropzone-border-bottom-radius, var(--uploader-button-border-radius))));
+    border-bottom-right-radius: var(--uploader-button-hover-border-bottom-radius, var(--uploader-button-hover-border-radius, var(--uploader-dropzone-border-bottom-radius, var(--uploader-button-border-radius))));
+    border-bottom-color: var(--uploader-button-hover-border-bottom-color, var(--uploader-button-hover-border-color, var(--uploader-button-border-bottom-color, var(--uploader-button-border-color))));
+    border-bottom-style: var(--uploader-button-hover-border-bottom-style, var(--uploader-button-hover-border-style, var(--uploader-button-border-bottom-style, var(--uploader-button-border-style))));
+    border-bottom-width: var(--uploader-button-hover-border-bottom-width, var(--uploader-button-hover-border-width, var(--uploader-button-border-bottom-width, var(--uploader-button-border-width))));
+
+    margin-top: var(--uploader-button-hover-margin-top, var(--uploader-button-hover-margin, var(--uploader-button-margin-top, var(--uploader-button-margin))));
+    margin-right: var(--uploader-button-hover-margin-right, var(--uploader-button-hover-margin, var(--uploader-button-margin-right, var(--uploader-button-margin))));
+    margin-bottom: var(--uploader-button-hover-margin-bottom, var(--uploader-button-hover-margin, var(--uploader-button-margin-bottom, var(--uploader-button-margin))));
+    margin-left: var(--uploader-button-hover-margin-left, var(--uploader-button-hover-margin, var(--uploader-button-margin-left, var(--uploader-button-margin))));
+
+    padding-top: var(--uploader-button-hover-padding-top, var(--uploader-button-hover-padding, var(--uploader-button-padding-top, var(--uploader-button-padding))));
+    padding-right: var(--uploader-button-hover-padding-right, var(--uploader-button-hover-padding, var(--uploader-button-padding-right, var(--uploader-button-padding))));
+    padding-bottom: var(--uploader-button-hover-padding-bottom, var(--uploader-button-hover-padding, var(--uploader-button-padding-bottom, var(--uploader-button-padding))));
+    padding-left: var(--uploader-button-hover-padding-left, var(--uploader-button-hover-padding, var(--uploader-button-padding-left, var(--uploader-button-padding))));
+}
+
+.file-uploader button.mat-raised-button:hover {
+    --mdc-protected-button-container-color: var(--uploader-button-hover-background-color, var(--uploader-button-background-color));
+    --mdc-protected-button-label-text-color: var(--uploader-button-hover-color, var(--uploader-button-color));
+    --mdc-typography-button-font-family: var(--uploader-button-hover-font-family, var(--uploader-button-font-family));
+    --mdc-typography-button-font-size: var(--uploader-button-hover-font-size, var(--uploader-button-font-size));
+    --mdc-typography-button-font-weight: var(--uploader-button-hover-font-weight, var(--uploader-button-font-weight));
+    --mdc-typography-button-letter-spacing: var(--uploader-button-hover-letter-spacing, var(--uploader-button-letter-spacing));
+    --mdc-typography-button-line-height: var(--uploader-button-hover-text-line-height, var(--uploader-button-text-line-height));
+
+    font-style: var(--uploader-button-hover-font-style, var(--uploader-button-hover-style));
+
+    border-top-left-radius: var(--uploader-button-hover-border-left-radius, var(--uploader-button-hover-border-radius, var(--uploader-button-border-left-radius, var(--uploader-button-border-radius))));
+    border-bottom-left-radius: var(--uploader-button-hover-border-left-radius, var(--uploader-button-hover-border-radius, var(--uploader-button-border-left-radius, var(--uploader-button-border-radius))));
+    border-left-color: var(--uploader-button-hover-border-left-color, var(--uploader-button-hover-border-color, var(--uploader-button-border-left-color, var(--uploader-button-border-color))));
+    border-left-style: var(--uploader-button-hover-border-left-style, var(--uploader-button-hover-border-style, var(--uploader-button-border-left-style, var(--uploader-button-border-style))));
+    border-left-width: var(--uploader-button-hover-border-left-width, var(--uploader-button-hover-border-width, var(--uploader-button-border-left-width, var(--uploader-button-border-width))));
+
+    border-top-right-radius: var(--uploader-button-hover-border-right-radius, var(--uploader-button-hover-border-radius, var(--uploader-button-border-right-radius, var(--uploader-button-border-radius))));
+    border-bottom-right-radius: var(--uploader-button-hover-border-right-radius, var(--uploader-button-hover-border-radius, var(--uploader-button-border-right-radius, var(--uploader-button-border-radius))));
+    border-right-color: var(--uploader-button-hover-border-right-color, var(--uploader-button-hover-border-color, var(--uploader-button-border-right-color, var(--uploader-button-border-color))));
+    border-right-style: var(--uploader-button-hover-border-right-style, var(--uploader-button-hover-border-style, var(--uploader-button-border-right-style, var(--uploader-button-border-style))));
+    border-right-width: var(--uploader-button-hover-border-right-width, var(--uploader-button-hover-border-width, var(--uploader-button-border-right-width, var(--uploader-button-border-width))));
+
+    border-top-left-radius: var(--uploader-button-hover-border-top-radius, var(--uploader-button-hover-border-radius, var(--uploader-button-border-top-radius, var(--uploader-button-border-radius))));
+    border-top-right-radius: var(--uploader-button-hover-border-top-radius, var(--uploader-button-hover-border-radius, var(--uploader-button-border-top-radius, var(--uploader-button-border-radius))));
+    border-top-color: var(--uploader-button-hover-border-top-color, var(--uploader-button-hover-border-color, var(--uploader-button-border-top-color, var(--uploader-button-border-color))));
+    border-top-style: var(--uploader-button-hover-border-top-style, var(--uploader-button-hover-border-style, var(--uploader-button-border-top-style, var(--uploader-button-border-style))));
+    border-top-width: var(--uploader-button-hover-border-top-width, var(--uploader-button-hover-border-width, var(--uploader-button-border-top-width, var(--uploader-button-border-width))));
+
+    border-bottom-left-radius: var(--uploader-button-hover-border-bottom-radius, var(--uploader-button-hover-border-radius, var(--uploader-dropzone-border-bottom-radius, var(--uploader-button-border-radius))));
+    border-bottom-right-radius: var(--uploader-button-hover-border-bottom-radius, var(--uploader-button-hover-border-radius, var(--uploader-dropzone-border-bottom-radius, var(--uploader-button-border-radius))));
+    border-bottom-color: var(--uploader-button-hover-border-bottom-color, var(--uploader-button-hover-border-color, var(--uploader-button-border-bottom-color, var(--uploader-button-border-color))));
+    border-bottom-style: var(--uploader-button-hover-border-bottom-style, var(--uploader-button-hover-border-style, var(--uploader-button-border-bottom-style, var(--uploader-button-border-style))));
+    border-bottom-width: var(--uploader-button-hover-border-bottom-width, var(--uploader-button-hover-border-width, var(--uploader-button-border-bottom-width, var(--uploader-button-border-width))));
+
+    margin-top: var(--uploader-button-hover-margin-top, var(--uploader-button-hover-margin, var(--uploader-button-margin-top, var(--uploader-button-margin))));
+    margin-right: var(--uploader-button-hover-margin-right, var(--uploader-button-hover-margin, var(--uploader-button-margin-right, var(--uploader-button-margin))));
+    margin-bottom: var(--uploader-button-hover-margin-bottom, var(--uploader-button-hover-margin, var(--uploader-button-margin-bottom, var(--uploader-button-margin))));
+    margin-left: var(--uploader-button-hover-margin-left, var(--uploader-button-hover-margin, var(--uploader-button-margin-left, var(--uploader-button-margin))));
+
+    padding-top: var(--uploader-button-hover-padding-top, var(--uploader-button-hover-padding, var(--uploader-button-padding-top, var(--uploader-button-padding))));
+    padding-right: var(--uploader-button-hover-padding-right, var(--uploader-button-hover-padding, var(--uploader-button-padding-right, var(--uploader-button-padding))));
+    padding-bottom: var(--uploader-button-hover-padding-bottom, var(--uploader-button-hover-padding, var(--uploader-button-padding-bottom, var(--uploader-button-padding))));
+    padding-left: var(--uploader-button-hover-padding-left, var(--uploader-button-hover-padding, var(--uploader-button-padding-left, var(--uploader-button-padding))));
+}
+
+/* ======= END: File Uploaded Styles ======= */
+
+/* ======= START: Slide Toggle Styles ======= */
+
+.mat-mdc-slide-toggle,
+.mat-mdc-slide-toggle.mat-accent {
+    --mdc-switch-selected-handle-color: var(--slide-toggle-handle-color) !important;
+    --mdc-switch-selected-hover-handle-color: var(--slide-toggle-hover-handle-color, var(--slide-toggle-handle-color)) !important;
+    --mdc-switch-selected-focus-handle-color: var(--slide-toggle-focus-within-handle-color, var(--slide-toggle-hover-handle-color, var(--slide-toggle-handle-color))) !important;
+    --mdc-switch-selected-pressed-handle-color: var(--slide-toggle-handle-color) !important;
+    --mdc-switch-handle-surface-color: var(--slide-toggle-handle-color) !important;
+
+    --mdc-switch-selected-track-color: var(--slide-toggle-track-color) !important;
+    --mdc-switch-selected-hover-track-color: var(--slide-toggle-hover-track-color, var(--slide-toggle-track-color)) !important;
+    --mdc-switch-selected-focus-track-color: var(--slide-toggle-focus-within-track-color, var(--slide-toggle-hover-track-color, var(--slide-toggle-track-color))) !important;
+    --mdc-switch-selected-pressed-track-color: var(--slide-toggle-track-color) !important;
+}
+
+mat-slide-toggle .mdc-form-field label {
+    --mat-slide-toggle-label-text-size: var(--slide-toggle-font-size);
+    --mat-slide-toggle-label-text-font: var(--slide-toggle-font-family);
+    --mat-slide-toggle-label-text-tracking: var(--slide-toggle-letter-spacing);
+    --mat-slide-toggle-label-text-weight: var(--slide-toggle-font-weight);
+    --mat-slide-toggle-label-text-line-height: var(--slide-toggle-line-height);
+
+    font-style: var(--slide-toggle-font-style);
+    color: var(--slide-toggle-color);
+    letter-spacing: var(--slide-toggle-letter-spacing);
+    font-stretch: var(--slide-toggle-font-stretch);
+    font-variant: var(--slide-toggle-font-variant);
+    font-variant-caps: var(--slide-toggle-font-variant-caps);
+    text-align: var(-part-text-align);
+
+    margin-top: var(--slide-toggle-margin-top, var(--slide-toggle-margin));
+    margin-right: var(--slide-toggle-margin-right, var(--slide-toggle-margin));
+    margin-bottom: var(--slide-toggle-margin-bottom, var(--slide-toggle-margin));
+    margin-left: var(--slide-toggle-margin-left, var(--slide-toggle-margin));
+}
+
+mat-slide-toggle:hover .mdc-form-field label {
+    --mat-slide-toggle-label-text-size: var(--slide-toggle-hover-font-size, var(--slide-toggle-font-size));
+    --mat-slide-toggle-label-text-font: var(--slide-toggle-hover-font-family, var(--slide-toggle-font-family));
+    --mat-slide-toggle-label-text-tracking: var(--slide-toggle-hover-letter-spacing, var(--slide-toggle-letter-spacing));
+    --mat-slide-toggle-label-text-weight: var(--slide-toggle-hover-font-weight, var(--slide-toggle-font-weight));
+    --mat-slide-toggle-label-text-line-height: var(--slide-toggle-hover-font-line-height, var(--slide-toggle-font-line-height));
+
+    font-style: var(--slide-toggle-hover-font-style, var(--slide-toggle-font-style));
+    color: var(--slide-toggle-hover-color, var(--slide-toggle-color));
+    letter-spacing: var(--slide-toggle-hover-letter-spacing, var(--slide-toggle-letter-spacing));
+    font-stretch: var(--slide-toggle-hover-font-stretch, var(--slide-toggle-font-stretch));
+    font-variant: var(--slide-toggle-hover-font-variant, var(--slide-toggle-font-variant));
+    font-variant-caps: var(--slide-toggle-hover-font-variant-caps, var(--slide-toggle-font-variant-caps));
+    text-align: var(--slide-toggle-hover-text-align, var(--slide-toggle-text-align));
+
+    margin-top: var(--slide-toggle-hover-margin-top, var(--slide-toggle-hover-margin, var(--slide-toggle-margin-top, var(--slide-toggle-margin))));
+    margin-right: var(--slide-toggle-hover-margin-right, var(--slide-toggle-hover-margin, var(--slide-toggle-margin-right, var(--slide-toggle-margin))));
+    margin-bottom: var(--slide-toggle-hover-margin-bottom, var(--slide-toggle-hover-margin, var(--slide-toggle-margin-bottom, var(--slide-toggle-margin))));
+    margin-left: var(--slide-toggle-hover-margin-left, var(--slide-toggle-hover-margin, var(--slide-toggle-margin-left, var(--slide-toggle-margin))));
+}
+
+mat-slide-toggle:focus-within .mdc-form-field label {
+    --mat-slide-toggle-label-text-size: var(--slide-toggle-focus-within-font-size, var(--slide-toggle-hover-font-size, var(--slide-toggle-font-size)));
+    --mat-slide-toggle-label-text-font: var(--slide-toggle-focus-within-font-family, var(--slide-toggle-hover-font-family, var(--slide-toggle-font-family)));
+    --mat-slide-toggle-label-text-tracking: var(--slide-toggle-focus-within-letter-spacing, var(--slide-toggle-hover-letter-spacing, var(--slide-toggle-letter-spacing)));
+    --mat-slide-toggle-label-text-weight: var(--slide-toggle-focus-within-font-weight, var(--slide-toggle-hover-font-weight, var(--slide-toggle-font-weight)));
+    --mat-slide-toggle-label-text-line-height: var(--slide-toggle-focus-within-font-line-height, var(--slide-toggle-hover-font-line-height, var(--slide-toggle-font-line-height)));
+
+    font-style: var(--slide-toggle-focus-within-font-style, var(--slide-toggle-hover-font-style, var(--slide-toggle-font-style)));
+    color: var(--slide-toggle-focus-within-color, var(--slide-toggle-hover-color, var(--slide-toggle-color)));
+    font-stretch: var(--slide-toggle-focus-within-font-stretch, var(--slide-toggle-hover-font-stretch, var(--slide-toggle-font-stretch)));
+    font-variant: var(--slide-toggle-focus-within-font-variant, var(--slide-toggle-hover-font-variant, var(--slide-toggle-font-variant)));
+    font-variant-caps: var(--slide-toggle-focus-within-font-variant-caps, var(--slide-toggle-hover-font-variant-caps, var(--slide-toggle-font-variant-caps)));
+    text-align: var(--slide-toggle-focus-within-text-align, var(--slide-toggle-hover-text-align, var(--slide-toggle-text-align)));
+
+    margin-top: var(--slide-toggle-focus-within-margin-top, var(--slide-toggle-focus-within-margin, var(--slide-toggle-margin-top, var(--slide-toggle-margin))));
+    margin-right: var(--slide-toggle-focus-within-margin-right, var(--slide-toggle-focus-within-margin, var(--slide-toggle-margin-right, var(--slide-toggle-margin))));
+    margin-bottom: var(--slide-toggle-focus-within-margin-bottom, var(--slide-toggle-focus-within-margin, var(--slide-toggle-margin-bottom, var(--slide-toggle-margin))));
+    margin-left: var(--slide-toggle-focus-within-margin-left, var(--slide-toggle-focus-within-margin, var(--slide-toggle-margin-left, var(--slide-toggle-margin))));
+}
+
+.mat-mdc-slide-toggle:hover,
+.mat-mdc-slide-toggle.mat-accent {
+    --mdc-switch-handle-surface-color: var(--slide-toggle-hover-handle-color, var(--slide-toggle-selected-handle-color)) !important;
+}
+
+.mat-mdc-slide-toggle:focus-within,
+.mat-mdc-slide-toggle.mat-accent {
+    --mdc-switch-handle-surface-color: var(--slide-toggle-focus-within-handle-color, var(--slide-toggle-hover-handle-color, var(--slide-toggle-selected-handle-color))) !important;
+}
+
+/* ======= END: Slide toggle Styles ======= */
+
+/* ======= START: Button Styles ======= */
+
+.mdc-button,
+.mat-mdc-raised-button:not(:disabled) {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-image: var(--button-background-image);
+}
+
+.mdc-button:hover,
+.mat-mdc-raised-button:not(:disabled):hover {
+    --mdc-protected-button-container-color: var(--button-hover-background-color, var(--button-background-color));
+    --mdc-protected-button-label-text-color: var(--button-label-hover-color, var(--button-label-color));
+    --mdc-typography-button-font-family: var(--button-label-hover-font-family, var(--button-label-font-family));
+    --mdc-typography-button-font-size: var(--button-label-hover-font-size, var(--button-label-font-size));
+    --mdc-typography-button-font-weight: var(--button-label-hover-font-weight, var(--button-label-font-weight));
+    --mdc-typography-button-letter-spacing: var(--button-label-hover-font-letter-spacing, var(--button-label-font-letter-spacing));
+    --mdc-typography-button-line-height: var(--button-label-hover-text-line-height, var(--button-label-text-line-height));
+
+    background-image:  var(--button-hover-background-image, var(--button-background-image));
+
+}
+
+.mat-mdc-raised-button[disabled]  {
+    --mdc-protected-button-container-color: var(--button-disabled-background-color, var(--button-background-color));
+    --mdc-protected-button-label-text-color: var(--button-disabled-label-color, var(--button-label-color));
+    --mdc-typography-button-font-family: var(--button-disabled-label-font-family, var(--button-label-font-family));
+    --mdc-typography-button-font-size: var(--button-disabled-label-font-size, var(--button-label-font-size));
+    --mdc-typography-button-font-weight: var(--button-disabled-label-font-weight, var(--button-label-font-weight));
+    --mdc-typography-button-letter-spacing: var(--button-disabled-label-font-letter-spacing ,var(--button-label-font-letter-spacing));
+    --mdc-typography-button-line-height: var(--button-disabled-label-line-height, var(--button-label-line-height));
+
+    background-image: var(--button-disabled-background-image, var(--button-background-image));
+}
+
+
+
+/* ======= END: Button Styles ======= */
+
+/* ======= START: Chips Input Styles ======= */
+app-chips-part-front,
+app-chips-part-front .mat-chip-listbox {
+    display: block;
+    height: 100%;
+}
+
+part .mat-mdc-chip-set .mdc-evolution-chip-set__chips {
+    height: 100%;
+}
+
+part .mat-mdc-chip-set .mdc-evolution-chip-set__chips.mdc-evolution-chip-set__chips {
+    margin-left: initial;
+}
+
+.mat-mdc-chip-set .mdc-evolution-chip.part-content {
+    margin-top: var(--part-margin-top, var(--part-margin));
+    margin-right: var(--part-margin-right, var(--part-margin));
+    margin-bottom: var(--part-margin-bottom, var(--part-margin));
+    margin-left: var(--part-margin-left, var(--part-margin));
+}
+
+.mat-mdc-standard-chip.part-content {
+    --mdc-chip-label-text-font: var(--chip-font-family);
+    --mdc-chip-label-text-size: var(--chip-font-size);
+    --mdc-chip-label-text-weight: var(--chip-font-weight);
+    --mdc-chip-disabled-label-text-color: var(--chip-color);
+    --mdc-chip-label-text-color: var(--chip-color);
+    --mdc-chip-label-text-line-height: var(--chip-line-height);
+    --mdc-chip-label-text-tracking: var(--chip-letter-spacing);
+
+    font-stretch: var(--input-answer-font-stretch);
+    font-style: var(--input-answer-font-style);
+    font-variant: var(--input-answer-font-variant);
+    font-variant-caps: var(--input-answer-font-variant-caps);
+    text-align: var(--input-answer-text-align-var);
+    border-radius: var(--part-border-radius);
+
+    background-color: var(--part-background-color);
+    background-clip: var(--part-background-clip);
+    background-image: var(--part-background-image);
+    background-attachment: var(--part-background-attachment);
+    background-position: var(--part-background-position);
+    background-repeat: var(--part-background-repeat);
+    background-size: var(--part-background-size);
+    background-origin: var(--part-background-origin);
+
+    border-top-left-radius: var(--part-border-left-radius, var(--part-border-top-left-radius, var(--part-border-radius)));
+    border-bottom-left-radius: var(--part-border-left-radius, var(--part-border-bottom-left-radius, var(--part-border-radius)));
+    border-top-right-radius: var(--part-border-right-radius, var(--part-border-top-right-radius, var(--part-border-radius)));
+    border-bottom-right-radius: var(--part-border-right-radius, var(--part-border-bottom-right-radius, var(--part-border-radius)));
+    border-top-left-radius: var(--part-border-top-radius, var(--part-border-top-left-radius, var(--part-border-radius)));
+    border-top-right-radius: var(--part-border-top-radius, var(--part-border-top-right-radius, var(--part-border-radius)));
+    border-bottom-left-radius: var(--part-border-bottom-radius, var(--part-border-bottom-left-radius, var(--part-border-radius)));
+    border-bottom-right-radius: var(--part-border-bottom-radius, var(--part-border-bottom-right-radius, var(--part-border-radius)));
+
+    height: 100%;
+}
+
+.mat-mdc-standard-chip.part-content:hover {
+
+    --mdc-chip-label-text-font: var(--chip-hover-font-family, var(--chip-font-family));
+    --mdc-chip-label-text-size: var(--chip-hover-font-size, var(--chip-font-size));
+    --mdc-chip-label-text-weight: var(--chip-hover-font-weight, var(--chip-font-weight));
+
+    --mdc-chip-disabled-label-text-color: var(--chip-hover-color, var(--chip-color));
+    --mdc-chip-label-text-color: var(--chip-hover-color, var(--chip-color));
+    --mdc-chip-label-text-line-height: var(--chip-hover-line-height, var(--chip-line-height));
+    --mdc-chip-label-text-tracking: var(--chip-hover-letter-spacing, var(--chip-letter-spacing));
+
+    font-stretch: var(--input-answer-hover-font-stretch, var(--input-answer-font-stretch));
+    font-style: var(--input-answer-hover-font-style, var(--input-answer-font-style));
+    font-variant: var(--input-answer-hover-font-variant, var(--input-answer-font-variant));
+    font-variant-caps: var(--input-answer-hover-font-variant-caps, var(--input-answer-font-variant-caps));
+    text-align: var(--input-answer-hover-text-align-var, var(--input-answer-text-align-var));
+
+    background-color: var(--part-hover-background-color, var(--part-background-color));
+    background-clip: var(--part-hover-background-clip, var(--part-background-clip));
+    background-image: var(--part-hover-background-image, var(--part-background-image));
+    background-attachment: var(--part-hover-background-attachment, var(--part-background-attachment));
+    background-position: var(--part-hover-background-position, var(--part-background-position));
+    background-repeat: var(--part-hover-background-repeat, var(--part-background-repeat));
+    background-size: var(--part-hover-background-size, var(--part-background-size));
+    background-origin: var(--part-hover-background-origin, var(--part-background-origin));
+
+    border-top-left-radius: var(--part-hover-border-left-radius, var(--part-hover-border-radius, var(--part-border-left-radius, var(--part-border-radius))));
+    border-bottom-left-radius: var(--part-hover-border-left-radius, var(--part-hover-border-radius, var(--part-border-left-radius, var(--part-border-radius))));
+    border-top-right-radius: var(--part-hover-border-right-radius, var(--part-hover-border-radius, var(--part-border-right-radius, var(--part-border-radius))));
+    border-bottom-right-radius: var(--part-hover-border-right-radius, var(--part-hover-border-radius, var(--part-border-right-radius, var(--part-border-radius))));
+    border-top-left-radius: var(--part-hover-border-top-radius, var(--part-hover-border-radius, var(--part-border-top-radius, var(--part-border-radius))));
+    border-top-right-radius: var(--part-hover-border-top-radius, var(--part-hover-border-radius, var(--part-border-top-radius, var(--part-border-radius))));
+    border-bottom-left-radius: var(--part-hover-border-bottom-radius, var(--part-hover-border-radius, var(--part-border-bottom-radius, var(--part-border-radius))));
+    border-bottom-right-radius: var(--part-hover-border-bottom-radius, var(--part-hover-border-radius, var(--part-border-bottom-radius, var(--part-border-radius))));
+
+    height: 100%;
+}
+
+.mat-mdc-standard-chip.part-content:focus-within {
+    --mdc-chip-label-text-font: var(--chip-focus-font-family, var(--chip-font-family));
+    --mdc-chip-label-text-size: var(--chip-focus-font-size, var(--chip-font-size));
+    --mdc-chip-label-text-weight: var(--chip-focus-font-weight, var(--chip-font-weight));
+
+    --mdc-chip-disabled-label-text-color: var(--chip-focus-color, var(--chip-color));
+    --mdc-chip-label-text-color: var(--chip-focus-color, var(--chip-color));
+    --mdc-chip-label-text-line-height: var(--chip-focus-line-height, var(--chip-line-height));
+    --mdc-chip-label-text-tracking: var(--chip-focus-letter-spacing, var(--chip-letter-spacing));
+
+    font-stretch: var(--input-answer-focus-within-font-stretch, var(--input-answer-hover-font-stretch, var(--input-answer-font-stretch)));
+    font-style: var(--input-answer-focus-within-font-style, var(--input-answer-hover-font-style, var(--input-answer-font-style)));
+    font-variant: var(--input-answer-focus-within-font-variant, var(--input-answer-hover-font-variant, var(--input-answer-font-variant)));
+    font-variant-caps: var(--input-answer-focus-within-font-variant-caps, var(--input-answer-hover-font-variant-caps, var(--input-answer-font-variant-caps)));
+    text-align: var(--input-answer-focus-within-text-align-var, var(--input-answer-hover-text-align-var, var(--input-answer-text-align-var)));
+
+    background-color: var(--part-focus-background-color, var(--part-background-color));
+    background-clip: var(--part-focus-background-clip, var(--part-background-clip));
+    background-image: var(--part-focus-background-image, var(--part-background-image));
+    background-attachment: var(--part-focus-background-attachment, var(--part-background-attachment));
+    background-position: var(--part-focus-background-position, var(--part-background-position));
+    background-repeat: var(--part-focus-background-repeat, var(--part-background-repeat));
+    background-size: var(--part-focus-background-size, var(--part-background-size));
+    background-origin: var(--part-focus-background-origin, var(--part-background-origin));
+
+    border-top-left-radius: var(--part-focus-border-left-radius, var(--part-focus-border-radius, var(--part-border-left-radius, var(--part-border-radius))));
+    border-bottom-left-radius: var(--part-focus-border-left-radius, var(--part-focus-border-radius, var(--part-border-left-radius, var(--part-border-radius))));
+    border-top-right-radius: var(--part-focus-border-right-radius, var(--part-focus-border-radius, var(--part-border-right-radius, var(--part-border-radius))));
+    border-bottom-right-radius: var(--part-focus-border-right-radius, var(--part-focus-border-radius, var(--part-border-right-radius, var(--part-border-radius))));
+    border-top-left-radius: var(--part-focus-border-top-radius, var(--part-focus-border-radius, var(--part-border-top-radius, var(--part-border-radius))));
+    border-top-right-radius: var(--part-focus-border-top-radius, var(--part-focus-border-radius, var(--part-border-top-radius, var(--part-border-radius))));
+    border-bottom-left-radius: var(--part-focus-border-bottom-radius, var(--part-focus-border-radius, var(--part-border-bottom-radius, var(--part-border-radius))));
+    border-bottom-right-radius: var(--part-focus-border-bottom-radius, var(--part-focus-border-radius, var(--part-border-bottom-radius, var(--part-border-radius))));
+
+    height: 100%;
+}
+
+mat-chip .mdc-evolution-chip__text-label {
+    font-size: var(--chip-font-size, unset);
+    letter-spacing: var(--chip-letter-spacing, unset);
+    font-weight: var(--chip-font-weight, unset);
+    font-style: var(--chip-font-style, unset);
+    color: var(--chip-color, unset);
+    font-family: var(--chip-font-family, unset);
+    line-height: var(--chip-line-height, unset);
+    text-align: var(--chip-text-align, unset);
+    font-stretch: var(--chip-font-stretch);
+    font-variant: var(--chip-font-variant);
+    font-variant-caps: var(--chip-font-variant-caps);
+
+    word-break: var(--chip-word-break, unset);
+    white-space: var(--chip-white-space, unset);
+    word-spacing: var(--chip-word-spacing, unset);
+
+    text-decoration-line: var(--chip-text-decoration-line);
+    text-decoration-style: var(--chip-text-decoration-style);
+    text-decoration-color: var(--chip-text-decoration-color);
+    text-decoration-thickness: var(--chip-text-decoration-thickness);
+
+    --mdc-chip-label-text-font: var(--chip-font-family);
+    --mdc-chip-label-text-size: var(--chip-font-size);
+    --mdc-chip-label-text-weight: var(--chip-font-weight);
+
+    --mdc-chip-disabled-label-text-color: var(--chip-color);
+    --mdc-chip-label-text-color: var(--chip-color);
+    --mdc-chip-label-text-line-height: var(--chip-line-height);
+    --mdc-chip-label-text-tracking: var(--chip-letter-spacing);
+}
+
+/* ======= END: Chip Input Styles ======= */
+
+/* ======= START: Icon Button Styles ======= */
+
+button.icon-button .mat-mdc-focus-indicator {
+
+}
+button.icon-button, button.part-content.mat-mdc-fab-base {
+    --mdc-fab-container-color: var(--icon-button-background-color);
+    --mdc-fab-icon-color: var(--icon-button-icon-color);
+    --mdc-fab-container-shape: var(--icon-button-border-radius, 50%);
+
+    border-radius: var(--icon-button-border-radius, 50%);
+    background-color: var(--icon-button-background-color);
+    background-image: var(--icon-button-background-image);
+    background-attachment: var(--icon-button-background-attachment);
+    background-position: var(--icon-button-background-position);
+    background-repeat: var(--icon-button-background-repeat);
+    background-size: var(--icon-button-background-size);
+    background-origin: var(--icon-button-background-origin);
+
+    border-left-color: var(--icon-button-border-left-color, var(--icon-button-border-color));
+    border-left-style: var(--icon-button-border-left-style, var(--icon-button-border-style));
+    border-left-width: var(--icon-button-border-left-width, var(--icon-button-border-width));
+
+    border-right-color: var(--icon-button-border-right-color, var(--icon-button-border-color));
+    border-right-style: var(--icon-button-border-right-style, var(--icon-button-border-style));
+    border-right-width: var(--icon-button-border-right-width, var(--icon-button-border-width));
+
+    border-top-color: var(--icon-button-border-top-color, var(--icon-button-border-color));
+    border-top-style: var(--icon-button-border-top-style, var(--icon-button-border-style));
+    border-top-width: var(--icon-button-border-top-width, var(--icon-button-border-width));
+
+    border-bottom-color: var(--icon-button-border-bottom-color, var(--icon-button-border-color));
+    border-bottom-style: var(--icon-button-border-bottom-style, var(--icon-button-border-style));
+    border-bottom-width: var(--icon-button-border-bottom-width, var(--icon-button-border-width));
+
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+}
+
+button.icon-button mat-icon {
+    color: var(--icon-button-color);
+    font-size: var(--icon-button-size, calc(var(--part-width) - 18px));
+}
+
+button.icon-button:focus {
+    --mdc-fab-container-color: var(--icon-button-background-color);
+    --mdc-fab-icon-color: var(--icon-button-icon-color);
+    --mdc-fab-container-shape: var(--icon-button-border-radius, 50%);
+}
+
+button.icon-button:focus,
+button.icon-button .mat-mdc-button-ripple,
+button.icon-button .mat-mdc-button-persistent-ripple,
+button.icon-button .mat-mdc-button-persistent-ripple::before {
+    border-radius: var(--icon-button-border-radius, 50%);
+}
+
+
+
+#app-root button.icon-button:hover {
+    --mdc-fab-container-color: var(--icon-button-hover-background-color, var(--icon-button-background-color));
+    --mdc-fab-icon-color: var(--icon-button-hover-icon-color, var(--icon-button-icon-color));
+    --mdc-fab-container-shape: var(--icon-button-hover-border-radius, var(--icon-button-border-radius, 50%));
+
+    border-radius: var(--icon-button-hover-border-radius, var(--icon-button-border-radius, 50%));
+    background-color: var(--icon-button-hover-background-color, var(--icon-button-background-color));
+    background-image: var(--icon-button-hover-background-image, var(--icon-button-background-image));
+    background-attachment: var(--icon-button-hover-background-attachment, var(--icon-button-background-attachment));
+    background-position: var(--icon-button-hover-background-position, var(--icon-button-background-position));
+    background-repeat: var(--icon-button-hover-background-repeat, var(--icon-button-background-repeat));
+    background-size: var(--icon-button-hover-background-size, var(--icon-button-background-size));
+    background-origin: var(--icon-button-hover-background-origin, var(--icon-button-background-origin));
+
+    border-left-color: var(--icon-button-hover-border-left-color, var(--icon-button-hover-border-color, var(--icon-button-border-left-color, var(--icon-button-border-color))));
+    border-left-style: var(--icon-button-hover-border-left-style, var(--icon-button-hover-border-style, var(--icon-button-border-left-style, var(--icon-button-border-style))));
+    border-left-width: var(--icon-button-hover-border-left-width, var(--icon-button-hover-border-width, var(--icon-button-border-left-width, var(--icon-button-border-width))));
+
+    border-right-color: var(--icon-button-hover-border-right-color, var(--icon-button-hover-border-color, var(--icon-button-border-right-color, var(--icon-button-border-color))));
+    border-right-style: var(--icon-button-hover-border-right-style, var(--icon-button-hover-border-style, var(--icon-button-border-right-style, var(--icon-button-border-style))));
+    border-right-width: var(--icon-button-hover-border-right-width, var(--icon-button-hover-border-width, var(--icon-button-border-right-width, var(--icon-button-border-width))));
+
+    border-top-color: var(--icon-button-hover-border-top-color, var(--icon-button-hover-border-color, var(--icon-button-border-top-color, var(--icon-button-border-color))));
+    border-top-style: var(--icon-button-hover-border-top-style, var(--icon-button-hover-border-style, var(--icon-button-border-top-style, var(--icon-button-border-style))));
+    border-top-width: var(--icon-button-hover-border-top-width, var(--icon-button-hover-border-width, var(--icon-button-border-top-width, var(--icon-button-border-width))));
+
+    border-bottom-color: var(--icon-button-hover-border-bottom-color, var(--icon-button-hover-border-color, var(--icon-button-border-bottom-color, var(--icon-button-border-color))));
+    border-bottom-style: var(--icon-button-hover-border-bottom-style, var(--icon-button-hover-border-style, var(--icon-button-border-bottom-style, var(--icon-button-border-style))));
+    border-bottom-width: var(--icon-button-hover-border-bottom-width, var(--icon-button-hover-border-width, var(--icon-button-border-bottom-width, var(--icon-button-border-width))));
+
+
+}
+
+#app-root button.icon-button:hover mat-icon {
+    color: var(--icon-button-hover-color, var(--icon-button-color));
+    font-size: var(--icon-button-hover-size, var(--icon-button-size, calc(var(--part-width) - 18px)));
+}
+
+/* ======= END: Icon Button Styles ======= */
+
+/* ======= START: Input Styles ======= */
+
+mat-form-field input:focus {
+    border: unset;
+}
+
+mat-form-field input[type='text']:focus,
+mat-form-field input[type='email']:focus,
+mat-form-field input[type='url']:focus,
+mat-form-field input[type='password']:focus,
+mat-form-field input[type='number']:focus,
+mat-form-field input[type='date']:focus,
+mat-form-field input[type='datetime-local']:focus,
+mat-form-field input[type='month']:focus,
+mat-form-field input[type='search']:focus,
+mat-form-field input[type='tel']:focus,
+mat-form-field input[type='time']:focus,
+mat-form-field input[type='week']:focus,
+mat-form-field input[multiple]:focus,
+mat-form-field textarea:focus,
+mat-form-field select:focus {
+    border: unset;
+    box-shadow: unset;
+}
+
+mat-form-field input[type='text'],
+mat-form-field input[type='email'],
+mat-form-field input[type='url'],
+mat-form-field input[type='password'],
+mat-form-field input[type='number'],
+mat-form-field input[type='date'],
+mat-form-field input[type='datetime-local'],
+mat-form-field input[type='month'],
+mat-form-field input[type='search'],
+mat-form-field input[type='tel'],
+mat-form-field input[type='time'],
+mat-form-field input[type='week'],
+mat-form-field input[multiple],
+mat-form-field textarea,
+mat-form-field select {
+    padding-top: unset;
+    padding-left: unset;
+    padding-right: unset;
+    padding-bottom: unset;
+    border: unset;
+    box-shadow: unset;
+}
+
+.mat-mdc-text-field-wrapper,
+.mdc-text-field.mat-mdc-text-field-wrapper {
+    background-color: var(--input-background-color);
+    border-radius: var(--input-border-radius);
+}
+
+.mat-mdc-text-field-wrapper:hover,
+.mdc-text-field.mat-mdc-text-field-wrapper:hover {
+    background-color: var(--input-hover-background-color, var(--input-background-color));
+    border-radius: var(--input-hover-border-radius, var(--input-border-radius));
+}
+
+.mat-mdc-text-field-wrapper:focus,
+.mdc-text-field.mat-mdc-text-field-wrapper:focus{
+    background-color: var(--input-focus-background-color, var(--input-background-color));
+    border-radius: var(--input-focus-border-radius, var(--input-border-radius));
+}
+
+mat-form-field.mat-mdc-form-field:hover,
+mat-form-field:hover .mdc-text-field--outlined {
+    --mdc-outlined-text-field-outline-width: var(--input-hover-border-width, var(--input-border-width));
+    --mdc-outlined-text-field-container-shape: var(--input-hover-border-radius, var(--input-border-radius));
+}
+
+mat-form-field.mat-mdc-form-field,
+mat-form-field .mdc-text-field--outlined {
+    --mdc-outlined-text-field-outline-width: var(--input-border-width);
+    --mdc-outlined-text-field-outline-color: var(--input-border-color);
+    --mdc-outlined-text-field-container-shape: var(--input-border-radius);
+
+    --mdc-outlined-text-field-focus-outline-width: var(--input-focus-within-border-width, var(--input-focus-border-width, var(--input-hover-border-width, var(--input-border-width))));
+    --mdc-outlined-text-field-focus-outline-color: var(--input-focus-within-border-color, var(--input-focus-border-color, var(--input-hover-border-color, var(--input-border-color))));
+    --mdc-outlined-text-field-focus-container-shape: var(--input-focus-within-border-radius, var(--input-focus-border-radius, var(--input-hover-border-radius, var(--input-border-radius))));
+    --mdc-outlined-text-field-hover-outline-color: var(--input-hover-border-color, var(--input-border-color));
+
+    --mat-form-field-outlined-label-text-populated-size: var(--input-label-font-size);
+    --mdc-outlined-text-field-label-text-font: var(--input-label-font-family);
+    --mdc-outlined-text-field-label-text-size: var(--input-label-font-size);
+    --mdc-outlined-text-field-label-text-tracking: var(--input-label-font-letter-spacing);
+    --mdc-outlined-text-field-label-text-weight: var(--input-label-font-weight);
+    --mdc-outlined-text-field-label-text-color: var(--input-label-font-color, var(--input-label-color));
+
+    --mdc-outlined-text-field-hover-label-text-color: var(--input-label-hover-color, var(--input-label-focus-color));
+    --mdc-outlined-text-field-focus-label-text-color: var(--input-label-focus-within-color, var(--input-label-focus-color, var(--input-label-hover-color, var(--input-label-focus-color))));
+
+    font-style: var(--input-label-font-style) !important;
+}
+
+mat-form-field.mat-mdc-form-field:hover,
+mat-form-field:hover .mdc-text-field--outlined {
+    --mat-form-field-outlined-label-text-populated-size: var(--input-label-hover-font-size, var(--input-label-font-size));
+    --mdc-outlined-text-field-label-text-font: var(--input-label-hover-font-family, var(--input-label-font-family));
+    --mdc-outlined-text-field-label-text-size: var(--input-label-hover-font-size, var(--input-label-font-size));
+    --mdc-outlined-text-field-label-text-tracking: var(--input-label-hover-font-letter-spacing, var(--input-label-font-letter-spacing));
+    --mdc-outlined-text-field-label-text-weight: var(--input-label-hover-font-weight, var(--input-label-font-weight));
+    --mdc-outlined-text-field-label-text-color: var(--input-label-hover-color, var(--input-label-hover-font-color, var(--input-label-color)));
+}
+
+mat-form-field.mat-mdc-form-field.mat-focused,
+mat-form-field.mat-focused .mdc-text-field--outlined {
+    --mat-form-field-outlined-label-text-populated-size: var(--input-label-focus-within-font-size, var(--input-label-focus-font-size, var(--input-label-hover-font-size, var(--input-label-font-size))));
+    --mdc-outlined-text-field-label-text-font: var(--input-label-focus-within-font-family, var(--input-label-focus-font-family, var(--input-label-hover-font-family, var(--input-label-font-family))));
+    --mdc-outlined-text-field-label-text-size: var(--input-label-focus-within-font-size, var(--input-label-focus-font-size, var(--input-label-hover-font-size, var(--input-label-font-size))));
+    --mdc-outlined-text-field-label-text-tracking: var(--input-label-focus-font-within-letter-spacing, var(--input-label-focus-font-letter-spacing, var(--input-label-hover-font-letter-spacing, var(--input-label-font-letter-spacing))));
+    --mdc-outlined-text-field-label-text-weight: var(--input-label-focus-within-font-weight, var(--input-label-focus-font-weight, var(--input-label-hover-font-weight, var(--input-label-font-weight))));
+    --mdc-outlined-text-field-label-text-color: var(--input-label-focus-within-color, var(--input-label-focus-font-color, var(--input-label-hover-color, var(--input-label-color))));
+}
+
+mat-form-field.mat-mdc-form-field input,
+mat-form-field.mat-mdc-form-field textarea,
+mat-form-field.mat-mdc-form-field mat-select,
+mat-form-field .mdc-text-field--outlined input,
+mat-form-field .mdc-text-field--outlined textarea {
+    font-family: var(--input-answer-font-family) !important;
+    line-height: var(--input-answer-font-line-height) !important;
+    font-size: var(--input-answer-font-size) !important;
+    letter-spacing: var(--input-answer-letter-spacing) !important;
+    word-spacing: var(--input-answer-word-spacing) !important;
+    font-weight: var(--input-answer-font-weight) !important;
+    font-stretch: var(--input-answer-font-stretch) !important;
+    font-style: var(--input-answer-font-style) !important;
+    font-variant: var(--input-answer-font-variant) !important;
+    font-variant-caps: var(--input-answer-font-variant-caps) !important;
+    text-align: var(--input-answer-font-alignment) !important;
+    color: var(--input-answer-color, var(--input-answer-font-color)) !important;
+    word-break: var(--input-answer-word-break) !important;
+    white-space: var(--input-answer-white-space) !important;
+}
+
+mat-form-field:hover .mat-mdc-form-field input,
+mat-form-field:hover .mat-mdc-form-field textarea,
+mat-form-field:hover .mat-mdc-form-field mat-select,
+mat-form-field:hover .mdc-text-field--outlined input,
+mat-form-field:hover .mdc-text-field--outlined textarea {
+    font-family: var(--input-answer-hover-font-family, var(--input-answer-font-family)) !important;
+    line-height: var(--input-answer-hover-font-line-height, var(--input-answer-font-line-height)) !important;
+    font-size: var(--input-answer-hover-font-size, var(--input-answer-font-size)) !important;
+    letter-spacing: var(--input-answer-hover-letter-spacing, var(--input-answer-letter-spacing)) !important;
+    word-spacing: var(--input-answer-hover-word-spacing, var(--input-answer-word-spacing)) !important;
+    font-weight: var(--input-answer-hover-font-weight, var(--input-hover-font-weight)) !important;
+    font-stretch: var(--input-answer-hover-font-stretch, var(--input-hover-font-stretch)) !important;
+    font-style: var(--input-answer-hover-font-style, var(--input-answer-font-style)) !important;
+    font-variant: var(--input-answer-hover-font-variant, var(--input-answer-font-variant)) !important;
+    font-variant-caps: var(--input-answer-hover-font-variant-caps, var(--input-answer-font-variant-caps)) !important;
+    text-align: var(--input-answer-hover-font-alignment, var(--input-answer-font-alignment)) !important;
+    color: var(--input-answer-hover-color, var(--input-answer-hover-font-color, var(--input-answer-color))) !important;
+    word-break: var(--input-answer-hover-word-break, var(--input-answer-word-break)) !important;
+    white-space: var(--input-answer-hover-white-space, var(--input-answer-white-space)) !important;
+}
+
+mat-form-field.mat-focused.mat-mdc-form-field input,
+mat-form-field.mat-focused.mat-mdc-form-field textarea,
+mat-form-field.mat-focused.mat-mdc-form-field mat-select,
+mat-form-field.mat-focused .mdc-text-field--outlined input,
+mat-form-field.mat-focused .mdc-text-field--outlined textarea,
+mat-form-field.mat-focused .mdc-text-field--outlined mat-select {
+    font-family: var(--input-answer-focus-within-font-family, var(--input-answer-focus-font-family, var(--input-answer-hover-font-family, var(--input-answer-font-family)))) !important;
+    line-height: var(--input-answer-focus-within-font-line-height, var(--input-answer-focus-font-line-height, var(--input-answer-hover-font-line-height, var(--input-answer-font-line-height)))) !important;
+    font-size: var(--input-answer-focus-within-font-size, var(--input-answer-focus-font-size, var(--input-answer-hover-font-size, var(--input-answer-font-size)))) !important;
+    letter-spacing: var(--input-answer-focus-within-letter-spacing, var(--input-answer-focus-letter-spacing, var(--input-answer-hover-letter-spacing, var(--input-answer-letter-spacing)))) !important;
+    word-spacing: var(--input-answer-focus-within-word-spacing, var(--input-answer-focus-word-spacing, var(--input-answer-hover-word-spacing, var(--input-answer-word-spacing)))) !important;
+    font-weight: var(--input-answer-focus-within-font-weight, var(--input-answer-focus-font-weight, var(--input-answer-hover-font-weight, var(--input-answer-font-weight)))) !important;
+    font-stretch: var(--input-answer-focus-within-font-stretch, var(--input-answer-focus-font-stretch, var(--input-answer-hover-font-stretch, var(--input-answer-font-stretch)))) !important;
+    font-style: var(--input-answer-focus-within-font-style, var(--input-answer-focus-font-style, var(--input-answer-hover-font-style, var(--input-answer-font-style)))) !important;
+    font-variant: var(--input-answer-focus-within-font-variant, var(--input-answer-focus-font-variant, var(--input-answer-hover-font-variant, var(--input-answer-font-variant)))) !important;
+    font-variant-caps: var(--input-answer-focus-within-font-variant-caps, var(--input-answer-focus-font-variant-caps, var(--input-answer-hover-font-variant-caps, var(--input-answer-font-variant-caps)))) !important;
+    text-align: var(--input-answer-focus-within-font-alignment, var(--input-answer-focus-font-alignment, var(--input-answer-hover-font-alignment, var(--input-answer-font-alignment)))) !important;
+    word-break: var(--input-answer-focus-within-word-break, var(--input-answer-focus-word-break, var(--input-answer-hover-word-break, var(--input-answer-word-break)))) !important;
+    white-space: var(--input-answer-focus-within-white-space, var(--input-answer-focus-white-space, var(--input-answer-hover-white-space, var(--input-answer-white-space)))) !important;
+    color: var(--input-answer-focus-within-color, var(--input-answer-focus-within-font-color, var(--input-answer-hover-color, var(--input-answer-color)))) !important;
+}
+
+mat-form-field.mat-form-field-appearance-outline .mdc-notched-outline .mdc-notched-outline__leading,
+mat-form-field.mat-form-field-appearance-outline .mdc-notched-outline .mdc-notched-outline__notch,
+mat-form-field.mat-form-field-appearance-outline .mdc-notched-outline .mdc-notched-outline__trailing {
+    border-style: var(--input-border-style);
+}
+
+mat-form-field.mat-form-field-appearance-outline.mat-focused .mdc-notched-outline .mdc-notched-outline__leading,
+mat-form-field.mat-form-field-appearance-outline.mat-focused .mdc-notched-outline .mdc-notched-outline__notch,
+mat-form-field.mat-form-field-appearance-outline.mat-focused .mdc-notched-outline .mdc-notched-outline__trailing {
+    border-style: var(--input-focus-within-border-style, var(--input-focus-border-style, var(--input-hover-border-style, var(--input-border-style))));
+}
+
+mat-form-field.mat-form-field-appearance-outline:hover .mdc-notched-outline .mdc-notched-outline__leading,
+mat-form-field.mat-form-field-appearance-outline:hover .mdc-notched-outline .mdc-notched-outline__notch,
+mat-form-field.mat-form-field-appearance-outline:hover .mdc-notched-outline .mdc-notched-outline__trailing {
+    border-style: var(--input-hover-border-style, var(--input-border-style));
+}
+
+mat-form-field.mat-form-field-appearance-outline .mdc-notched-outline--notched .mdc-notched-outline__notch {
+    border-top: none !important;
+}
+
+mat-form-field.mat-form-field-appearance-outline .mdc-notched-outline .mdc-notched-outline__leading,
+mat-form-field.mat-form-field-appearance-outline .mdc-notched-outline .mdc-notched-outline__notch {
+    border-right: none !important;
+}
+
+mat-form-field.mat-form-field-appearance-outline .mdc-notched-outline .mdc-notched-outline__trailing {
+    border-left: none !important;
+}
+
+/* ======= END: Input Styles ======= */
+
+/* ======= START: Checkbox Styles ======= */
+
+.checkbox-grid {
+    display: grid;
+    align-items: start;
+    gap: var(--checkbox-field-grid-template-columns);
+    grid-template-columns: var(--checkbox-field-column-gap);
+}
+
+.checkbox-field .question {
+    margin-top: var(--checkbox-field-label-margin-top, var(--checkbox-field-label-margin));
+    margin-right: var(--checkbox-field-label-margin-right, var(--checkbox-field-label-margin));
+    margin-bottom: var(--checkbox-field-label-margin-bottom, var(--checkbox-field-label-margin));
+    margin-left: var(--checkbox-field-label-margin-left, var(--checkbox-field-label-margin));
+
+    font-size: var(--checkbox-field-label-font-size);
+    letter-spacing: var(--checkbox-field-label-letter-spacing);
+    font-weight: var(--checkbox-field-label-font-weight);
+    font-style: var(--checkbox-field-label-font-style);
+    color: var(--checkbox-field-label-color);
+    font-family: var(--checkbox-field-label-font-family);
+    line-height: var(--checkbox-field-label-line-height);
+}
+
+.checkbox-field .question:hover {
+    margin-top: var(--checkbox-field-label-hover-margin-top, var(--checkbox-field-label-hover-margin, var(--checkbox-field-label-margin-top, var(--checkbox-field-label-margin))));
+    margin-right: var(--checkbox-field-label-hover-margin-right, var(--checkbox-field-label-hover-margin, var(--checkbox-field-label-margin-right, var(--checkbox-field-label-margin))));
+    margin-bottom: var(--checkbox-field-label-hover-margin-bottom, var(--checkbox-field-label-hover-margin, var(--checkbox-field-label-margin-bottom, var(--checkbox-field-label-margin))));
+    margin-left: var(--checkbox-field-label-hover-margin-left, var(--checkbox-field-label-hover-margin, var(--checkbox-field-label-margin-left, var(--checkbox-field-label-margin))));
+
+    font-size: var(--checkbox-field-label-hover-font-size, var(--checkbox-field-label-font-size));
+    letter-spacing: var(--checkbox-field-label-hover-letter-spacing, var(--checkbox-field-label-letter-spacing));
+    font-weight: var(--checkbox-field-label-hover-font-weight, var(--checkbox-field-label-font-weight));
+    font-style: var(--checkbox-field-label-hover-font-style, var(--checkbox-field-label-font-style));
+    color: var(--checkbox-field-label-hover-color, var(--checkbox-field-label-color));
+    font-family: var(--checkbox-field-label-hover-font-family, var(--checkbox-field-label-font-family));
+    line-height: var(--checkbox-field-label-hover-line-height, var(--checkbox-field-label-line-height));
+}
+
+.checkbox-field .question:focus-within {
+    margin-top: var(--checkbox-field-label-hover-margin-top, var(--checkbox-field-label-hover-margin, var(--checkbox-field-label-margin-top, var(--checkbox-field-label-margin))));
+    margin-right: var(--checkbox-field-label-hover-margin-right, var(--checkbox-field-label-hover-margin, var(--checkbox-field-label-margin-right, var(--checkbox-field-label-margin))));
+    margin-bottom: var(--checkbox-field-label-hover-margin-bottom, var(--checkbox-field-label-hover-margin, var(--checkbox-field-label-margin-bottom, var(--checkbox-field-label-margin))));
+    margin-left: var(--checkbox-field-label-hover-margin-left, var(--checkbox-field-label-hover-margin, var(--checkbox-field-label-margin-left, var(--checkbox-field-label-margin))));
+
+    font-size: var(--checkbox-field-label-focus-within-font-size, var(--checkbox-field-label-hover-font-size, var(--checkbox-field-label-font-size)));
+    letter-spacing: var(--checkbox-field-label-focus-within-letter-spacing, var(--checkbox-field-label-hover-letter-spacing, var(--checkbox-field-label-letter-spacing)));
+    font-weight: var(--checkbox-field-label-focus-within-font-weight, var(--checkbox-field-label-hover-font-weight, var(--checkbox-field-label-font-weight)));
+    font-style: var(--checkbox-field-label-focus-within-font-style, var(--checkbox-field-label-hover-font-style, var(--checkbox-field-label-font-style)));
+    color: var(--checkbox-field-label-focus-within-color, var(--checkbox-field-label-hover-color, var(--checkbox-field-label-color)));
+    font-family: var(--checkbox-field-label-focus-within-font-family, var(--checkbox-field-label-hover-font-family, var(--checkbox-field-label-font-family)));
+    line-height: var(--checkbox-field-label-focus-within-line-height, var(--checkbox-field-label-hover-line-height, var(--checkbox-field-label-line-height)));
+}
+
+.checkbox-field .choice .mdc-form-field {
+    font-size: var(--checkbox-field-answer-font-size);
+    letter-spacing: var(--checkbox-field-answer-letter-spacing);
+    font-weight: var(--checkbox-field-answer-font-weight);
+    font-style: var(--checkbox-field-answer-font-style);
+    color: var(--checkbox-field-answer-color);
+    font-family: var(--checkbox-field-answer-font-family);
+    line-height: var(--checkbox-field-answer-line-height);
+}
+
+.checkbox-field .choice .mdc-form-field:hover {
+    font-size: var(--checkbox-field-answer-hover-font-size, var(--checkbox-field-answer-font-size));
+    letter-spacing: var(--checkbox-field-answer-hover-letter-spacing, var(--checkbox-field-answer-letter-spacing));
+    font-weight: var(--checkbox-field-answer-hover-font-weight, var(--checkbox-field-answer-font-weight));
+    font-style: var(--checkbox-field-answer-hover-font-style, var(--checkbox-field-answer-font-style));
+    color: var(--checkbox-field-answer-hover-color, var(--checkbox-field-answer-color));
+    font-family: var(--checkbox-field-answer-hover-font-family, var(--checkbox-field-answer-font-family));
+    line-height: var(--checkbox-field-answer-hover-line-height, var(--checkbox-field-answer-line-height));
+}
+
+.checkbox-field .choice .mdc-form-field:focus-within {
+    font-size: var(--checkbox-field-answer-focus-within-font-size, var(--checkbox-field-answer-hover-font-size, var(--checkbox-field-answer-font-size)));
+    letter-spacing: var(--checkbox-field-answer-focus-within-letter-spacing, var(--checkbox-field-answer-hover-letter-spacing, var(--checkbox-field-answer-letter-spacing)));
+    font-weight: var(--checkbox-field-answer-focus-within-font-weight, var(--checkbox-field-answer-hover-font-weight, var(--checkbox-field-answer-font-weight)));
+    font-style: var(--checkbox-field-answer-focus-within-font-style, var(--checkbox-field-answer-hover-font-style, var(--checkbox-field-answer-font-style)));
+    color: var(--checkbox-field-answer-focus-within-color, var(--checkbox-field-answer-hover-color, var(--checkbox-field-answer-color)));
+    font-family: var(--checkbox-field-answer-focus-within-font-family, var(--checkbox-field-answer-hover-font-family, var(--checkbox-field-answer-font-family)));
+    line-height: var(--checkbox-field-answer-focus-within-line-height, var(--checkbox-field-answer-hover-line-height, var(--checkbox-field-answer-line-height)));
+}
+
+.checkbox-field mat-grid-tile {
+    margin-top: var(--checkbox-field-answer-margin-top, var(--checkbox-field-answer-margin));
+    margin-right: var(--checkbox-field-answer-margin-right, var(--checkbox-field-answer-margin));
+    margin-bottom: var(--checkbox-field-answer-margin-bottom, var(--checkbox-field-answer-margin));
+    margin-left: var(--checkbox-field-answer-margin-left, var(--checkbox-field-answer-margin));
+}
+
+.checkbox-field mat-grid-tile:hover {
+    margin-top: var(--checkbox-field-answer-hover-margin-top, var(--checkbox-field-answer-hover-margin, var(--checkbox-field-answer-margin-top, var(--checkbox-field-answer-margin))));
+    margin-right: var(--checkbox-field-answer-hover-margin-right, var(--checkbox-field-answer-hover-margin, var(--checkbox-field-answer-margin-right, var(--checkbox-field-answer-margin))));
+    margin-bottom: var(--checkbox-field-answer-hover-margin-bottom, var(--checkbox-field-answer-hover-margin, var(--checkbox-field-answer-margin-bottom, var(--checkbox-field-answer-margin))));
+    margin-left: var(--checkbox-field-answer-hover-margin-left, var(--checkbox-field-answer-hover-margin, var(--checkbox-field-answer-margin-left, var(--checkbox-field-answer-margin))));
+}
+
+.checkbox-field mat-grid-tile:focus-within {
+    margin-top: var(--checkbox-field-answer-focus-within-margin-top, var(--checkbox-field-answer-focus-within-margin, var(--checkbox-field-answer-hover-margin-top, var(--checkbox-field-answer-hover-margin, var(--checkbox-field-answer-margin-top, var(--checkbox-field-answer-margin))))));
+    margin-right: var(--checkbox-field-answer-focus-within-margin-right, var(--checkbox-field-answer-focus-within-margin, var(--checkbox-field-answer-hover-margin-right, var(--checkbox-field-answer-hover-margin, var(--checkbox-field-answer-margin-right, var(--checkbox-field-answer-margin))))));
+    margin-bottom: var(--checkbox-field-answer-focus-within-margin-bottom, var(--checkbox-field-answer-focus-within-margin, var(--checkbox-field-answer-hover-margin-bottom, var(--checkbox-field-answer-hover-margin, var(--checkbox-field-answer-margin-bottom, var(--checkbox-field-answer-margin))))));
+    margin-left: var(--checkbox-field-answer-focus-within-margin-left, var(--checkbox-field-answer-focus-within-margin, var(--checkbox-field-answer-hover-margin-left, var(--checkbox-field-answer-hover-margin, var(--checkbox-field-answer-margin-left, var(--checkbox-field-answer-margin))))));
+}
+
+.checkbox-field mat-checkbox.mat-mdc-checkbox.mat-primary {
+    --mdc-checkbox-unselected-icon-color: var(--checkbox-field-unselected-color);
+    --mdc-checkbox-unselected-hover-icon-color: var(--checkbox-field-hover-unselected-color, var(--checkbox-field-unselected-color));
+    --mdc-checkbox-unselected-pressed-icon-color: var(--checkbox-field-hover-unselected-color, var(--checkbox-field-unselected-color));
+    --mdc-checkbox-selected-focus-icon-color: var(--checkbox-field-focus-within-selected-color, var(--checkbox-field-selected-color));
+    --mdc-checkbox-selected-hover-icon-color: var(--checkbox-field-hover-selected-color, var(--checkbox-field-selected-color));
+    --mdc-checkbox-selected-icon-color: var(--checkbox-field-selected-color);
+    --mdc-checkbox-pressed-focus-icon-color: var(--checkbox-field-focus-within-selected-color, var(--checkbox-field-selected-color));
+    --mdc-checkbox-pressed-hover-icon-color: var(--checkbox-field-hover-selected-color, var(--checkbox-field-selected-color));
+    --mdc-checkbox-pressed-icon-color: var(--checkbox-field-selected-color);
+    --mdc-theme-text-primary-on-background: var(--checkbox-field-unselected-color);
+}
+
+.checkbox-field mat-checkbox.choice:hover {
+    --mdc-checkbox-unselected-icon-color: var(--checkbox-field-hover-unselected-color, var(--checkbox-field-unselected-color));
+    --mdc-checkbox-selected-icon-color: var(--checkbox-field-hover-selected-color, var(--checkbox-field-selected-color));
+}
+
+.checkbox-field mat-checkbox.choice:focus-within,
+.checkbox-field mat-checkbox.choice:focus,
+.checkbox-field mat-checkbox.choice:active {
+    --mdc-checkbox-unselected-icon-color: var(--checkbox-field-focus-within-unselected-color, var(--checkbox-field-hover-unselected-color, var(--checkbox-field-unselected-color)));
+    --mdc-checkbox-selected-icon-color: var(--checkbox-field-focus-within-selected-color, var(--checkbox-field-hover-selected-color, var(--checkbox-field-selected-color)));
+}
+
+/* ======= END: Checkbox Styles ======= */
+
+/* ======= START: Radiobutton Styles ======= */
+
+.radiobutton-field .question {
+    margin-top: var(--radiobutton-field-label-margin-top, var(--radiobutton-field-label-margin));
+    margin-right: var(--radiobutton-field-label-margin-right, var(--radiobutton-field-label-margin));
+    margin-bottom: var(--radiobutton-field-label-margin-bottom, var(--radiobutton-field-label-margin));
+    margin-left: var(--radiobutton-field-label-margin-left, var(--radiobutton-field-label-margin));
+
+    font-size: var(--radiobutton-field-label-font-size);
+    letter-spacing: var(--radiobutton-field-label-letter-spacing);
+    font-weight: var(--radiobutton-field-label-font-weight);
+    font-style: var(--radiobutton-field-label-font-style);
+    color: var(--radiobutton-field-label-color);
+    font-family: var(--radiobutton-field-label-font-family);
+    line-height: var(--radiobutton-field-label-line-height);
+}
+
+.radiobutton-field:hover .question {
+    margin-top: var(--radiobutton-field-label-hover-margin-top, var(--radiobutton-field-label-hover-margin, var(--radiobutton-field-label-margin-top, var(--radiobutton-field-label-margin))));
+    margin-right: var(--radiobutton-field-label-hover-margin-right, var(--radiobutton-field-label-hover-margin, var(--radiobutton-field-label-margin-right, var(--radiobutton-field-label-margin))));
+    margin-bottom: var(--radiobutton-field-label-hover-margin-bottom, var(--radiobutton-field-label-hover-margin, var(--radiobutton-field-label-margin-bottom, var(--radiobutton-field-label-margin))));
+    margin-left: var(--radiobutton-field-label-hover-margin-left, var(--radiobutton-field-label-hover-margin, var(--radiobutton-field-label-margin-left, var(--radiobutton-field-label-margin))));
+
+    font-size: var(--radiobutton-field-label-hover-font-size, var(--radiobutton-field-label-font-size));
+    letter-spacing: var(--radiobutton-field-label-hover-letter-spacing, var(--radiobutton-field-label-letter-spacing));
+    font-weight: var(--radiobutton-field-label-hover-font-weight, var(--radiobutton-field-label-font-weight));
+    font-style: var(--radiobutton-field-label-hover-font-style, var(--radiobutton-field-label-font-style));
+    color: var(--radiobutton-field-label-hover-color, var(--radiobutton-field-label-color));
+    font-family: var(--radiobutton-field-label-hover-font-family, var(--radiobutton-field-label-font-family));
+    line-height: var(--radiobutton-field-label-hover-line-height, var(--radiobutton-field-label-line-height));
+}
+
+.radiobutton-field:focus-within .question {
+    margin-top: var(--radiobutton-field-label-hover-margin-top, var(--radiobutton-field-label-hover-margin, var(--radiobutton-field-label-margin-top, var(--radiobutton-field-label-margin))));
+    margin-right: var(--radiobutton-field-label-hover-margin-right, var(--radiobutton-field-label-hover-margin, var(--radiobutton-field-label-margin-right, var(--radiobutton-field-label-margin))));
+    margin-bottom: var(--radiobutton-field-label-hover-margin-bottom, var(--radiobutton-field-label-hover-margin, var(--radiobutton-field-label-margin-bottom, var(--radiobutton-field-label-margin))));
+    margin-left: var(--radiobutton-field-label-hover-margin-left, var(--radiobutton-field-label-hover-margin, var(--radiobutton-field-label-margin-left, var(--radiobutton-field-label-margin))));
+
+    font-size: var(--radiobutton-field-label-focus-within-font-size, var(--radiobutton-field-label-hover-font-size, var(--radiobutton-field-label-font-size)));
+    letter-spacing: var(--radiobutton-field-label-focus-within-letter-spacing, var(--radiobutton-field-label-hover-letter-spacing, var(--radiobutton-field-label-letter-spacing)));
+    font-weight: var(--radiobutton-field-label-focus-within-font-weight, var(--radiobutton-field-label-hover-font-weight, var(--radiobutton-field-label-font-weight)));
+    font-style: var(--radiobutton-field-label-focus-within-font-style, var(--radiobutton-field-label-hover-font-style, var(--radiobutton-field-label-font-style)));
+    color: var(--radiobutton-field-label-focus-within-color, var(--radiobutton-field-label-hover-color, var(--radiobutton-field-label-color)));
+    font-family: var(--radiobutton-field-label-focus-within-font-family, var(--radiobutton-field-label-hover-font-family, var(--radiobutton-field-label-font-family)));
+    line-height: var(--radiobutton-field-label-focus-within-line-height, var(--radiobutton-field-label-hover-line-height, var(--radiobutton-field-label-line-height)));
+}
+
+.radiobutton-field .choice .mdc-form-field {
+    font-size: var(--radiobutton-field-answer-font-size);
+    letter-spacing: var(--radiobutton-field-answer-letter-spacing);
+    font-weight: var(--radiobutton-field-answer-font-weight);
+    font-style: var(--radiobutton-field-answer-font-style);
+    color: var(--radiobutton-field-answer-color);
+    font-family: var(--radiobutton-field-answer-font-family);
+    line-height: var(--radiobutton-field-answer-line-height);
+}
+
+.radiobutton-field .choice .mdc-form-field:hover {
+    font-size: var(--radiobutton-field-answer-hover-font-size, var(--radiobutton-field-answer-font-size));
+    letter-spacing: var(--radiobutton-field-answer-hover-letter-spacing, var(--radiobutton-field-answer-letter-spacing));
+    font-weight: var(--radiobutton-field-answer-hover-font-weight, var(--radiobutton-field-answer-font-weight));
+    font-style: var(--radiobutton-field-answer-hover-font-style, var(--radiobutton-field-answer-font-style));
+    color: var(--radiobutton-field-answer-hover-color, var(--radiobutton-field-answer-color));
+    font-family: var(--radiobutton-field-answer-hover-font-family, var(--radiobutton-field-answer-font-family));
+    line-height: var(--radiobutton-field-answer-hover-line-height, var(--radiobutton-field-answer-line-height));
+}
+
+.radiobutton-field .choice .mdc-form-field:focus-within {
+    font-size: var(--radiobutton-field-answer-focus-within-font-size, var(--radiobutton-field-answer-hover-font-size, var(--radiobutton-field-answer-font-size)));
+    letter-spacing: var(--radiobutton-field-answer-focus-within-letter-spacing, var(--radiobutton-field-answer-hover-letter-spacing, var(--radiobutton-field-answer-letter-spacing)));
+    font-weight: var(--radiobutton-field-answer-focus-within-font-weight, var(--radiobutton-field-answer-hover-font-weight, var(--radiobutton-field-answer-font-weight)));
+    font-style: var(--radiobutton-field-answer-focus-within-font-style, var(--radiobutton-field-answer-hover-font-style, var(--radiobutton-field-answer-font-style)));
+    color: var(--radiobutton-field-answer-focus-within-color, var(--radiobutton-field-answer-hover-color, var(--radiobutton-field-answer-color)));
+    font-family: var(--radiobutton-field-answer-focus-within-font-family, var(--radiobutton-field-answer-hover-font-family, var(--radiobutton-field-answer-font-family)));
+    line-height: var(--radiobutton-field-answer-focus-within-line-height, var(--radiobutton-field-answer-hover-line-height, var(--radiobutton-field-answer-line-height)));
+}
+
+.radiobutton-field mat-grid-tile {
+    margin-top: var(--radiobutton-field-answer-margin-top, var(--radiobutton-field-answer-margin));
+    margin-right: var(--radiobutton-field-answer-margin-right, var(--radiobutton-field-answer-margin));
+    margin-bottom: var(--radiobutton-field-answer-margin-bottom, var(--radiobutton-field-answer-margin));
+    margin-left: var(--radiobutton-field-answer-margin-left, var(--radiobutton-field-answer-margin));
+}
+
+.radiobutton-field mat-grid-tile:hover {
+    margin-top: var(--radiobutton-field-answer-hover-margin-top, var(--radiobutton-field-answer-hover-margin, var(--radiobutton-field-answer-margin-top, var(--radiobutton-field-answer-margin))));
+    margin-right: var(--radiobutton-field-answer-hover-margin-right, var(--radiobutton-field-answer-hover-margin, var(--radiobutton-field-answer-margin-right, var(--radiobutton-field-answer-margin))));
+    margin-bottom: var(--radiobutton-field-answer-hover-margin-bottom, var(--radiobutton-field-answer-hover-margin, var(--radiobutton-field-answer-margin-bottom, var(--radiobutton-field-answer-margin))));
+    margin-left: var(--radiobutton-field-answer-hover-margin-left, var(--radiobutton-field-answer-hover-margin, var(--radiobutton-field-answer-margin-left, var(--radiobutton-field-answer-margin))));
+}
+
+.radiobutton-field mat-grid-tile:focus-within {
+    margin-top: var(--radiobutton-field-answer-focus-within-margin-top, var(--radiobutton-field-answer-focus-within-margin, var(--radiobutton-field-answer-hover-margin-top, var(--radiobutton-field-answer-hover-margin, var(--radiobutton-field-answer-margin-top, var(--radiobutton-field-answer-margin))))));
+    margin-right: var(--radiobutton-field-answer-focus-within-margin-right, var(--radiobutton-field-answer-focus-within-margin, var(--radiobutton-field-answer-hover-margin-right, var(--radiobutton-field-answer-hover-margin, var(--radiobutton-field-answer-margin-right, var(--radiobutton-field-answer-margin))))));
+    margin-bottom: var(--radiobutton-field-answer-focus-within-margin-bottom, var(--radiobutton-field-answer-focus-within-margin, var(--radiobutton-field-answer-hover-margin-bottom, var(--radiobutton-field-answer-hover-margin, var(--radiobutton-field-answer-margin-bottom, var(--radiobutton-field-answer-margin))))));
+    margin-left: var(--radiobutton-field-answer-focus-within-margin-left, var(--radiobutton-field-answer-focus-within-margin, var(--radiobutton-field-answer-hover-margin-left, var(--radiobutton-field-answer-hover-margin, var(--radiobutton-field-answer-margin-left, var(--radiobutton-field-answer-margin))))));
+}
+
+.radiobutton-field .mat-mdc-radio-button {
+    --mdc-radio-selected-icon-color: var(--radiobutton-field-selected-color) !important;
+    --mdc-radio-unselected-icon-color: var(--radiobutton-field-unselected-color) !important;
+
+    --mdc-radio-selected-hover-icon-color: var(--radiobutton-field-hover-selected-color, var(--radiobutton-field-selected-color)) !important;
+    --mdc-radio-unselected-hover-icon-color: var(--radiobutton-field-hover-unselected-color, var(--radiobutton-field-unselected-color)) !important;
+
+    --mdc-radio-selected-focus-icon-color: var(--radiobutton-field-focus-within-selected-color, var(--radiobutton-field-hover-selected-color, var(--radiobutton-field-selected-color))) !important;
+    --mdc-radio-unselected-focus-icon-color: var(--radiobutton-field-focus-within-unselected-color, var(--radiobutton-field-hover-unselected-color, var(--radiobutton-field-unselected-color))) !important;
+}
+
+.radiobutton-field .mat-mdc-radio-button:focus,
+.radiobutton-field .mat-mdc-radio-button:focus-within {
+    --mdc-radio-selected-icon-color: var(--radiobutton-field-focus-within-selected-color, var(--radiobutton-field-focus-selected-color, var(--radiobutton-field-hover-selected-color, var(--radiobutton-field-selected-color)))) !important;
+    --mdc-radio-unselected-icon-color: var(--radiobutton-field-focus-within-unselected-color, var(--radiobutton-field-focus-unselected-color, var(--radiobutton-field-hover-unselected-color, var(--radiobutton-field-unselected-color)))) !important;
+}
+
+/* ======= END: Radiobutton Styles ======= */
+.mat-accordion {
+    --mat-expansion-container-shape: var(--accordion-border-radius);
+    --mat-expansion-container-background-color: var(--accordion-background-color);
+    --mat-expansion-container-text-color: var(--accordion-color);
+}
+
+.mat-accordion mat-panel-title mat-icon {
+    margin-right: 10px;
+}
+.mat-accordion .mat-expansion-panel {
+    border-top-left-radius: var(--accordion-border-left-radius, var(--accordion-border-top-left-radius, var(--accordion-border-radius)));
+    border-bottom-left-radius: var(--accordion-border-left-radius, var(--accordion-border-bottom-left-radius, var(-accordion-border-radius)));
+    border-left-color: var(--accordion-border-left-color, var(--accordion-border-color));
+    border-left-style: var(--accordion-border-left-style, var(--accordion-border-style));
+    border-left-width: var(--accordion-border-left-width, var(--accordion-border-width));
+
+    border-top-right-radius: var(--accordion-border-right-radius, var(--accordion-border-top-right-radius, var(--accordion-border-radius)));
+    border-bottom-right-radius: var(--accordion-border-right-radius, var(--accordion-border-bottom-right-radius, var(--accordion-border-radius)));
+    border-right-color: var(--accordion-border-right-color, var(--accordion-border-color));
+    border-right-style: var(--accordion-border-right-style, var(--accordion-border-style));
+    border-right-width: var(--accordion-border-right-width, var(--accordion-border-width));
+
+    border-top-left-radius: var(--accordion-border-top-radius, var(--accordion-border-top-left-radius, var(--accordion-border-radius)));
+    border-top-right-radius: var(--accordion-border-top-radius, var(--accordion-border-top-right-radius, var(--accordion-border-radius)));
+    border-top-color: var(--accordion-border-top-color, var(--accordion-border-color));
+    border-top-style: var(--accordion-border-top-style, var(--accordion-border-style));
+    border-top-width: var(--accordion-border-top-width, var(--accordion-border-width));
+
+    border-bottom-left-radius: var(--accordion-border-bottom-radius, var(--accordion-border-bottom-left-radius, var(--accordion-border-radius)));
+    border-bottom-right-radius: var(--accordion-border-bottom-radius, var(--accordion-border-bottom-right-radius, var(--accordion-border-radius)));
+    border-bottom-color: var(--accordion-border-bottom-color, var(--accordion-border-color));
+    border-bottom-style: var(--accordion-border-bottom-style, var(--accordion-border-style));
+    border-bottom-width: var(--accordion-border-bottom-width, var(--accordion-border-width));
+}
+
+.mat-accordion .mat-expansion-panel {
+    box-shadow: var(--accordion-shadow);
+}
+/* ======= START: Radiobutton Styles ======= */
+
+.slider-field mat-slider {
+    --mdc-slider-handle-color: var(--slider-color) !important;
+    --mdc-slider-focus-handle-color: var(--slider-color) !important;
+    --mdc-slider-hover-handle-color: var(--slider-color) !important;
+    --mdc-slider-active-track-color: var(--slider-color) !important;
+    --mdc-slider-inactive-track-color: var(--slider-color) !important;
+    --mat-mdc-slider-ripple-color: var(--slider-color) !important;
+    --mdc-slider-with-tick-marks-inactive-container-color: var(--slider-color) !important;
+}
+
+.slider-field .question {
+    margin-top: var(--slider-field-label-margin-top, var(--slider-field-label-margin));
+    margin-right: var(--slider-field-label-margin-right, var(--slider-field-label-margin));
+    margin-bottom: var(--slider-field-label-margin-bottom, var(--slider-field-label-margin));
+    margin-left: var(--slider-field-label-margin-left, var(--slider-field-label-margin));
+
+    font-size: var(--slider-field-label-font-size);
+    letter-spacing: var(--slider-field-label-letter-spacing);
+    font-weight: var(--slider-field-label-font-weight);
+    font-style: var(--slider-field-label-font-style);
+    color: var(--slider-field-label-color);
+    font-family: var(--slider-field-label-font-family);
+    line-height: var(--slider-field-label-line-height);
+}
+
+.slider-field .question:hover {
+    margin-top: var(--slider-field-label-hover-margin-top, var(--slider-field-label-hover-margin, var(--slider-field-label-margin-top, var(--slider-field-label-margin))));
+    margin-right: var(--slider-field-label-hover-margin-right, var(--slider-field-label-hover-margin, var(--slider-field-label-margin-right, var(--slider-field-label-margin))));
+    margin-bottom: var(--slider-field-label-hover-margin-bottom, var(--slider-field-label-hover-margin, var(--slider-field-label-margin-bottom, var(--slider-field-label-margin))));
+    margin-left: var(--slider-field-label-hover-margin-left, var(--slider-field-label-hover-margin, var(--slider-field-label-margin-left, var(--slider-field-label-margin))));
+
+    font-size: var(--slider-field-label-hover-font-size, var(--slider-field-label-font-size));
+    letter-spacing: var(--slider-field-label-hover-letter-spacing, var(--slider-field-label-letter-spacing));
+    font-weight: var(--slider-field-label-hover-font-weight, var(--slider-field-label-font-weight));
+    font-style: var(--slider-field-label-hover-font-style, var(--slider-field-label-font-style));
+    color: var(--slider-field-label-hover-color, var(--slider-field-label-color));
+    font-family: var(--slider-field-label-hover-font-family, var(--slider-field-label-font-family));
+    line-height: var(--slider-field-label-hover-line-height, var(--slider-field-label-line-height));
+}
+
+/* ======= END: Slider Field Styles ======= */
+
+/* ======= START: Accordion Styles ======= */
+
+/* ======= END: Accordion Styles ======= */
+
+h1 {
+    --title-font-size: var(--headline-large-font-size);
+    --title-letter-spacing: var(--headline-large-letter-spacing);
+    --title-font-weight: var(--headline-large-font-weight);
+    --title-font-style: var(--headline-large-font-style);
+    --title-color: var(--headline-large-font-color);
+    --title-font-family: var(--headline-large-font-family);
+}
+
+h2 {
+    --title-font-size: var(--headline-medium-font-size);
+    --title-letter-spacing: var(--headline-medium-letter-spacing);
+    --title-font-weight: var(--headline-medium-font-weight);
+    --title-font-style: var(--headline-medium-font-style);
+    --title-color: var(--headline-medium-font-color);
+    --title-font-family: var(--headline-medium-font-family);
+}
+
+h3 {
+    --title-font-size: var(--headline-small-font-size);
+    --title-letter-spacing: var(--headline-small-letter-spacing);
+    --title-font-weight: var(--headline-small-font-weight);
+    --title-font-style: var(--headline-small-font-style);
+    --title-color: var(--headline-small-font-color);
+    --title-font-family: var(--headline-small-font-family);
+}
+
+h4 {
+    --title-font-size: var(--title-large-font-size);
+    --title-letter-spacing: var(--title-large-letter-spacing);
+    --title-font-weight: var(--title-large-font-weight);
+    --title-font-style: var(--title-large-font-style);
+    --title-color: var(--title-large-font-color);
+    --title-font-family: var(--title-large-font-family);
+}
+
+h5 {
+    --title-font-size: var(--title-medium-font-size);
+    --title-letter-spacing: var(--title-medium-letter-spacing);
+    --title-font-weight: var(--title-medium-font-weight);
+    --title-font-style: var(--title-medium-font-style);
+    --title-color: var(--title-medium-font-color);
+    --title-font-family: var(--title-medium-font-family);
+}
+
+h6 {
+    --title-font-size: var(--title-small-font-size);
+    --title-letter-spacing: var(--title-small-letter-spacing);
+    --title-font-weight: var(--title-small-font-weight);
+    --title-font-style: var(--title-small-font-style);
+    --title-color: var(--title-small-font-color);
+    --title-font-family: var(--title-small-font-family);
+}
+
+.mat-typography h1,
+nocodex-page h1,
+.mat-typography h2,
+nocodex-page h2,
+.mat-typography h3,
+nocodex-page h3,
+.mat-typography h4,
+nocodex-page h4,
+.mat-typography h5,
+nocodex-page h5,
+.mat-typography h6,
+nocodex-page h6 {
+    font-size: var(--title-font-size, unset);
+    letter-spacing: var(--title-letter-spacing, unset);
+    font-weight: var(--title-font-weight, unset);
+    font-style: var(--title-font-style, unset);
+    color: var(--title-color, unset);
+    font-family: var(--title-font-family, unset);
+    line-height: var(--title-line-height, unset);
+    text-align: var(--title-text-align, unset);
+
+    word-break: var(--title-word-break, unset);
+    white-space: var(--title-white-space, unset);
+    word-spacing: var(--title-word-spacing, unset);
+
+    text-decoration-line: var(--title-text-decoration-line);
+    text-decoration-style: var(--title-text-decoration-style);
+    text-decoration-color: var(--title-text-decoration-color);
+    text-decoration-thickness: var(--title-text-decoration-thickness);
+    margin: 0;
+}
+
+.mat-typography h1:hover,
+nocodex-page h1:hover,
+.mat-typography h2:hover,
+nocodex-page h2:hover,
+.mat-typography h3:hover,
+nocodex-page h3:hover,
+.mat-typography h4:hover,
+nocodex-page h4:hover,
+.mat-typography h5:hover,
+nocodex-page h5:hover,
+.mat-typography h6:hover,
+nocodex-page h6:hover {
+    font-size: var(--title-hover-font-size, var(--title-font-size, unset));
+    letter-spacing: var(--title-hover-letter-spacing, var(--title-letter-spacing, unset));
+    font-weight: var(--title-hover-font-weight, var(--title-font-weight, unset));
+    font-style: var(--title-hover-font-style, var(--title-font-style, unset));
+    color: var(--title-hover-color, var(--title-color, unset));
+    font-family: var(--title-hover-font-family, var(--title-font-family, unset));
+    line-height: var(--title-hover-line-height, var(--title-line-height, unset));
+    text-align: var(--title-hover-text-align, var(--title-text-align, unset));
+
+    word-break: var(--title-hover-word-break, var(--title-word-break, unset));
+    white-space: var(--title-hover-white-space, var(--title-white-space, unset));
+    word-spacing: var(--title-hover-word-spacing, var(--title-word-spacing, unset));
+
+    text-decoration-line: var(--title-hover-text-decoration-line, var(--title-text-decoration-line));
+    text-decoration-style: var(--title-hover-text-decoration-style, var(--title-text-decoration-style));
+    text-decoration-color: var(--title-hover-text-decoration-color, var(--title-text-decoration-color));
+    text-decoration-thickness: var(--title-hover-text-decoration-thickness, var(--title-text-decoration-thickness));
+}
+
+mat-slider.mat-mdc-slider.mat-primary {
+    --mdc-slider-handle-color: var(--slider-color);
+    --mdc-slider-focus-handle-color: var(--slider-color);
+    --mdc-slider-hover-handle-color: var(--slider-color);
+    --mdc-slider-active-track-color: var(--slider-color);
+    --mdc-slider-inactive-track-color: var(--slider-color);
+    --mdc-slider-handle-color: var(--slider-color);
+    --mat-mdc-slider-ripple-color: var(--slider-color);
+    --mdc-slider-with-tick-marks-inactive-container-color: var(--slider-color);
+}
+
+mat-divider.mat-divider-vertical {
+    --mat-divider-color: var(--vertical-divider-color);
+}
+
+mat-divider.mat-divider-horizontal {
+    --mat-divider-color: var(--horizontal-divider-color);
+}
+
+mat-divider.mat-divider-vertical:hover {
+    --mat-divider-color: var(--vertical-divider-hover-color, var(--vertical-divider-color));
+}
+
+mat-divider.mat-divider-horizontal:hover {
+    --mat-divider-color: var(--horizontal-divider-hover-color, var(--horizontal-divider-color));
+}
+
+.mat-mdc-form-field-type-mat-select {
+    --mat-select-enabled-trigger-text-color: var(--input-font-color);
+    --mat-select-trigger-text-font: var(--input-font-family);
+    --mat-select-trigger-text-line-height: var(--input-font-line-height);
+    --mat-select-trigger-text-size: var(--input-font-size);
+    --mat-select-trigger-text-weight: var(--input-font-weight);
+    --mat-select-trigger-text-tracking: var(--input-font-letter-spacing);
+}
+
+.mat-mdc-form-field-type-mat-select:hover {
+    --mat-select-enabled-trigger-text-color: var(--input-hover-font-color, var(--input-font-color));
+    --mat-select-trigger-text-font: var(--input-hover-font-family, var(--input-font-family));
+    --mat-select-trigger-text-line-height: var(--input-font-line-height, var(--input-font-line-height));
+    --mat-select-trigger-text-size: var(--input-label-font-size, var(--input-font-size));
+    --mat-select-trigger-text-weight: var(--input-label-font-weight, var(--input-font-weight));
+    --mat-select-trigger-text-tracking: var(--input-label-font-letter-spacing, var(--input-font-letter-spacing));
+}
+
+.mat-mdc-tab-group, .mat-mdc-tab-nav-bar {
+    --mat-tab-header-active-label-text-color: var(--tab-accent-color);
+    --mat-tab-header-active-hover-label-text-color: var(--tab-hover-accent-color, var(--tab-accent-color));
+    --mat-tab-header-active-hover-indicator-color: var(--tab-hover-accent-color, var(--tab-accent-color));
+    --mat-tab-header-active-focus-label-text-color: var(--tab-accent-color);
+    --mat-tab-header-active-focus-indicator-color: var(--tab-accent-color);
+    --mat-tab-header-active-ripple-color: var(--tab-accent-color);
+    --mdc-tab-indicator-active-indicator-color: var(--tab-accent-color)
+}
+
+mat-tab-body {
+    border-bottom-left-radius: var(--part-border-bottom-radius, var(--part-border-radius));
+    border-bottom-right-radius: var(--part-border-right-radius, var(--part-border-radius));
+}
+
+mat-tab-header.mat-mdc-tab-header {
+    border-top-left-radius: var(--part-border-bottom-radius, var(--part-border-radius));
+    border-top-right-radius: var(--part-border-right-radius, var(--part-border-radius));
+    --mat-tab-header-label-text-font: var(--tab-font-family);
+    --mat-tab-header-label-text-size: var(--tab-font-size);
+    --mat-tab-header-label-text-line-height: var(--tab-line-height);
+    --mat-tab-header-label-text-weight: var(--tab-font-weight);
+    --mat-tab-header-inactive-label-text-color: var(--tab-color);
+    --mat-tab-header-inactive-focus-label-text-color: var(--tab-color);
+    --mat-tab-header-inactive-hover-label-text-color: var(--tab-color);
+}
+
+.mat-mdc-tab-body-content {
+    background-color: var(--tab-panel-background-color);
+    background-image: var(--tab-panel-background-image);
+    background-attachment: var(--tab-panel-background-attachment);
+    background-position: var(--tab-panel-background-position);
+    background-repeat: var(--tab-panel-background-repeat);
+    background-size: var(--tab-panel-background-size);
+    background-origin: var(--tab-panel-background-origin);
+}
+
+.mat-mdc-tab-body-content:hover {
+    background-color: var(--tab-panel-background-color, var(--tab-panel-hover-background-color));
+    background-image: var(--tab-panel-background-image, var(--tab-panel-hover-background-image));
+    background-attachment: var(--tab-panel-background-attachment, var(--tab-panel-hover-background-attachment));
+    background-position: var(--tab-panel-background-position, var(--tab-panel-hover-background-position));
+    background-repeat: var(--tab-panel-background-repeat, var(--tab-panel-hover-background-repeat));
+    background-size: var(--tab-panel-background-size, var(--tab-panel-hover-background-size));
+    background-origin: var(--tab-panel-background-origin, var(--tab-panel-hover-background-origin));
+}
+
+.mdc-tab.mat-mdc-tab {
+    background-color: var(--tab-background-color);
+    background-image: var(--tab-background-image);
+    background-attachment: var(--tab-background-attachment);
+    background-position: var(--tab-background-position);
+    background-repeat: var(--tab-background-repeat);
+    background-size: var(--tab-background-size);
+    background-origin: var(--tab-background-origin);
+}
+
+.mdc-tab.mat-mdc-tab:hover {
+    background-color: var(--tab-background-color, var(--tab-hover-background-color));
+    background-image: var(--tab-background-image, var(--tab-hover-background-image));
+    background-attachment: var(--tab-background-attachment, var(--tab-hover-background-attachment));
+    background-position: var(--tab-background-position, var(--tab-hover-background-position));
+    background-repeat: var(--tab-background-repeat, var(--tab-hover-background-repeat));
+    background-size: var(--tab-background-size, var(--tab-hover-background-size));
+    background-origin: var(--tab-background-origin, var(--tab-hover-background-origin));
+}
+
+mat-tab-group .mat-mdc-tab-body-wrapper {
+    height: calc(100% - 48px);
+}
+
+mat-tab-group .mat-mdc-tab-body-content,
+mat-tab-group .mat-mdc-tab-body-wrapper .mat-mdc-tab-body .mat-mdc-tab-body-content > .subcontainer {
+    height: 100%;
+    min-height: calc(var(--part-min-height) - 48px);
+    max-height: calc(var(--part-max-height) - 48px);
+    max-width: var(--part-max-width);
+    min-width: var(--part-min-width);
+}
+
+mat-tab-group .mat-mdc-tab-body-content {
+    padding: 0;
+}
+
+
+app-icon-part-front mat-icon,
+app-icon-part-front {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+app-datatable-part-front .part-content {
+    overflow: hidden;
+}
+
+app-datatable-part-front mat-form-field {
+    --input-border-color: var(--alternate-color);
+    --input-background-color: var(--part-background-color)
+}
+
+app-datatable-part-front .part-content .mat-mdc-icon-button:hover {
+    --mat-icon-button-hover-state-layer-opacity: 0.04;
+    --mat-icon-button-state-layer-color: var(--primary-color);
+}
+
+app-datatable-part-front .part-content .mat-mdc-option:hover {
+    background-color: var(--primary-color);
+}
+
+app-datatable-part-front .part-content {
+    overflow: hidden;
+}
+
+.mat-mdc-dialog-content {
+    max-height: unset !important;
+}
+
+.mat-mdc-no-data-row td {
+    text-align: center;
+    height: 9rem;
+}
+
+
+
+app-datatable-part-front .part-content .progress-wrapper {
+    width: 100%;
+    height: 6px;
+    background: #e0e0e0;
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+app-datatable-part-front .part-content .progress-fill {
+    height: 100%;
+    background: var(--primary-color);
+}
+
+app-datatable-part-front .part-content .actions-cell {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+}
+
+app-datatable-part-front .part-content .action-btn.destructive {
+    --btn-bg: var(--error-color);
+}
+
+app-datatable-part-front .part-content .action-btn.warning {
+    --btn-bg: var(--warning-color);
+}
+
+app-datatable-part-front .part-content .action-btn.primary {
+    --btn-bg: var(--primary-color);
+}
+
+app-datatable-part-front .part-content .action-btn.secondary {
+    --btn-bg: var(--secondary-color);
+}
+
+app-datatable-part-front .part-content .action-btn.tertiary {
+    --btn-bg: var(--tertiary-color);
+}
+
+app-datatable-part-front .part-content .action-btn.alternate {
+    --btn-bg: var(--alternate-color);
+}
+
+app-datatable-part-front .part-content .action-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px 8px;
+    border-radius: 12px;
+    --btn-bg: #f8f8f8;
+    background: var(--btn-bg);
+    cursor: pointer;
+    transition: background 0.2s, border-color 0.2s;
+    font-size: 12px;
+}
+
+app-datatable-part-front .part-content .action-btn:hover {
+    background: color-mix(in srgb, var(--btn-bg) 85%, black);
+    color: color-mix(in srgb, var(--btn-bg) 30%, white);
+}
+
+app-datatable-part-front .part-content .action-btn:active {
+    background: color-mix(in srgb, var(--btn-bg) 85%, black);
+    color: color-mix(in srgb, var(--btn-bg) 30%, white);
+}
+
+app-datatable-part-front .part-content .action-btn .icon-svg svg {
+    fill: currentColor;
+    stroke: currentColor;
+}
+
+app-datatable-part-front .part-content .action-btn .icon-text {
+    font-size: 16px;
+    line-height: 16px;
+}
+
+app-datatable-part-front .part-content .action-label {
+    font-size: 12px;
+}
+
+
+mat-form-field .input-icon,
+mat-slide-toggle .input-icon,
+.checkbox-field .input-icon,
+.radiobutton-field .input-icon,
+.slider-field .input-icon  {
+    color: var(--input-icon-color, black);
+}
+
+mat-form-field .input-icon:hover,
+mat-slide-toggle .input-icon:hover,
+.checkbox-field .input-icon:hover,
+.radiobutton-field .input-icon:hover,
+.slider-field .input-icon:hover {
+    color: var(--input-hover-icon-color, var(--input-icon-color, black));
+}
+
+mat-form-field input:focus .input-icon,
+mat-slide-toggle:focus .input-icon,
+.checkbox-field:focus .input-icon,
+.radiobutton-field:focus .input-icon,
+.slider-field:focus .input-icon {
+    color: var(--input-focus-icon-color, var(--input-icon-color, black));
+}
+
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+app-templateversion > app-template > .part-container > part > * > .part-content,
+template-part-template > .part-container > part > * > .part-content,
+app-plane-part-front > .part-content > part > * > .part-content,
+app-accordion-part-front > .part-content > mat-expansion-panel > div > div > div > .subcontainer > accordion-part > * > .part-content,
+app-tabs-part-front > mat-tab-group > div > mat-tab-body > div > .subcontainer > * > .part-content,
+app-stepper-part-front > mat-stepper > div > div > div > .secondarycontainer > stepper-part > * > .part-content {
+    position: absolute;
+}
+
+
+app-button-group-part-front,
+app-button-part-front,
+app-checkbox-field-part-front,
+app-color-input-field-part-front,
+app-date-field-part-front,
+app-dropdown-field-part-front,
+app-email-input-field-part-front,
+app-icon-button-part-front,
+app-input-field-part-front,
+app-number-input-field-part-front,
+app-password-input-field-part-front,
+app-radio-button-field-part-front,
+app-slide-toggle-field-part-front,
+app-slider-field-part-front,
+app-text-field-part-front,
+app-uploader-part-front,
+app-url-input-field-part-front,
+app-chips-part-front,
+app-horizontal-divider-front,
+app-icon-part-front,
+app-image-part-front,
+app-link-part-front,
+app-paging-part-front,
+app-template-part-front,
+textpartdetail,
+app-title-part-front,
+app-vertical-divider-front,
+app-otp-qr-part-front,
+app-html-part-front,
+app-accordion-part-front,
+app-datatable-part-front,
+app-horizontallist-part-front,
+app-plane-part-front,
+app-stepper-part-front,
+app-tabs-part-front,
+app-verticallist-part-front,
+app-bar-chart-part-front,
+app-line-chart-part-front,
+app-pie-chart-part-front,
+app-radar-chart-part-front,
+app-treemap-part-front,
+app-chips-input-field-part-front,
+app-pie-chart-part-front,
+app-stepper-part-front,
+app-line-chart-part-front,
+template-part-template,
+app-template-front,
+app-template-part-front,
+part,
+verticallist-part,
+horizontallist-part,
+tabs-part,
+accordion-part,
+stepper-part {
+    display: contents;
+}
